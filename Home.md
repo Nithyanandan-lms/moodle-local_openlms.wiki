@@ -84,7 +84,6 @@ The Content Designer Module Settings allow administrators and instructional desi
 It is the workspace where instructional designers create, organize, and customize course content within the Content Designer module. It provides a user-friendly interface with tools for adding and managing elements, ensuring the design aligns with learning objectives and branding standards.
 
 1. **Element Management:** Add, edit, reorder, and delete elements such as chapters, headings, paragraphs, images, videos, and interactive H5P content.
-
     Key features include:
 
     - **Add:** Create new elements such as chapters, headings, paragraphs, images, videos, or interactive H5P content.
@@ -93,6 +92,7 @@ It is the workspace where instructional designers create, organize, and customiz
     - **Reorder:** Change the sequence of elements to adjust the flow of content within the activity.
     - **Visibility:** Control the visibility of elements, allowing you to hide or show content based on requirements or stages of the course.
     - **Duplicate:** Copy elements to easily reuse or create similar content across different sections.
+    - **Report (Poll):** Generate detailed reports for polls to analyze responses, participation, and trends.
 
 ![content-designer-element-editor](https://github.com/user-attachments/assets/3667322a-8011-4cb0-ab04-94f0d914e40a)
 
