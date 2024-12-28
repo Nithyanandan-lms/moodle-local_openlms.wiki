@@ -78,7 +78,7 @@ The Content Designer Module Settings allow administrators and instructional desi
     - **Sequential Navigation (default):** In this method, users must complete tasks in a predefined order. They are not able to skip over any mandatory steps and must follow the sequence until all elements are completed. This ensures that the user follows a structured flow.
     - **Free:** Here, users have the flexibility to move through tasks in any order. They can skip over mandatory steps or return to them later as needed, providing a more flexible approach to completing the process.
 
-![general-activity-global-setting](https://github.com/user-attachments/assets/2cd9a827-0e1c-4764-bf5c-e062ebef8329)
+![general-activity-global-setting](https://github.com/user-attachments/assets/c4f19002-03de-4d42-8e93-bd6f1b0eceae)
 
 ### Content Editor
 It is the workspace where instructional designers create, organize, and customize course content within the Content Designer module. It provides a user-friendly interface with tools for adding and managing elements, ensuring the design aligns with learning objectives and branding standards.
@@ -117,7 +117,7 @@ The Element General Settings in Content Designer allow you to control the defaul
 14. **Hide on tablet:** The Hide on Tablet option allows you to hide a specific element when the page is viewed on a tablet screen.
 15. **Hide on mobile:** The Hide on Mobile option allows you to hide a specific element when the page is viewed on a mobile screen.
 
-![Element-general-global-setting](https://github.com/user-attachments/assets/213884cb-ff69-4476-b5ca-db2f91869888)
+![Element-general-global-setting](https://github.com/user-attachments/assets/8d0dd5d6-2b79-449a-8aa2-da4106ca4412)
 
 ## Global Elements setting
 The Global Elements Settings allow you to define the default behavior and appearance of various content elements across all chapters and activities, ensuring consistency and alignment with your organization's design standards. These settings control the layout, styling, and functionality of each element type, and can be customized globally for a unified learning experience.
@@ -125,17 +125,17 @@ The Global Elements Settings allow you to define the default behavior and appear
 ### Chapter
 Click on the **Chapter** element settings to view and customize its specific options, allowing you to create and organize the chapter within your course design.
 
-![chapter-global-setting](https://github.com/user-attachments/assets/6065a594-ca83-4940-8253-5f861bcace12)
+![chapter-global-setting](https://github.com/user-attachments/assets/06a895e6-ada8-424c-a012-87bd5c0f7549)
 
 ### Heading
 Click on the **Paragraph** element settings to view and customize its specific options, allowing you to adjust the textual element used to introduce or organize sections of content within a chapter or activity.
 
-![heading-global-setting](https://github.com/user-attachments/assets/0fe952ce-3619-41a8-8049-5fe8f91da838)
+![heading-global-setting](https://github.com/user-attachments/assets/0c0b9741-8c9f-4aa9-b37e-1e9d49a6bc49)
 
 ### Paragraph
 Click on the **Paragraph** element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course.
 
-![paragraph-global-setting](https://github.com/user-attachments/assets/5340c038-d591-40b8-9a35-aa3092189e3f)
+![paragraph-global-setting](https://github.com/user-attachments/assets/63b61811-a1ca-43df-a5a7-38d2f9a63ad6)
 
 ### Question
 A Question in Content Designer refers to an interactive element used to assess learner understanding and engagement with the course content. Questions can be included at various points throughout a course to reinforce key concepts, check comprehension, or provide learners with opportunities to apply what they have learned.
@@ -184,17 +184,17 @@ Refer to the Moodle documentation on <a href="https://docs.moodle.org/405/en/Que
 10. **Force language:** This setting allows a specific language to be enforced within a Moodle course. When enabled, the course interface will appear in the selected language for all participants, regardless of the language preferences set in their personal profiles.
 Refer to the Moodle documentation on <a href="https://docs.moodle.org/405/en/Course_settings#Force_language">Force Language</a>
 
-![question-global-setting](https://github.com/user-attachments/assets/6073333c-ebb2-4fe7-9664-4cd44b427a48)
+![question-global-setting](https://github.com/user-attachments/assets/48d60287-1bc6-45f7-9939-c55ccb98f6dd)
 
 ### Table of contents (Pro)
 Click on the **Table of Contents (TOC)** element settings to view and customize its specific options, an element that provides an overview of the structure of a course or chapter.
 
-![toc-global-setting](https://github.com/user-attachments/assets/aca6465e-9939-4596-91d6-3d35a7141313)
+![toc-global-setting](https://github.com/user-attachments/assets/1ba2acd8-698f-49c8-bbb0-6ad607db9d14)
 
 ### Outro (Pro)
 Click on the **Outro** element settings to view and customize its specific options, allowing you to create the final element or section within a chapter or activity that provides closure to the content.
 
-![outro-global-setting](https://github.com/user-attachments/assets/cbf76f8a-46e1-4d26-b6c7-abb74ec3a412)
+![outro-global-setting](https://github.com/user-attachments/assets/66483a06-1831-4aba-bbfe-54a16ecd0394)
 
 ### Content designer module settings
 
