@@ -96,8 +96,6 @@ It is the workspace where instructional designers create, organize, and customiz
 
 ![content-designer-element-editor](https://github.com/user-attachments/assets/3667322a-8011-4cb0-ab04-94f0d914e40a)
 
-![content-designer-view-element](https://github.com/user-attachments/assets/602b4ccf-ecbc-44fb-979f-4771b2abb434)
-
 ### Element general settings
 The Element General Settings in Content Designer allow you to control the default behavior and appearance of content elements within a chapter. These settings provide flexibility in customizing the way elements such as text, images, videos, and interactive components behave and appear across the course.
 
@@ -418,3 +416,9 @@ The Outro in Content Designer is the final element or section within a chapter o
     - **Back to Section:** Displays a button that links back to the current activity's section within the course.
 
 ![outro-element-setting](https://github.com/user-attachments/assets/15ee7847-474e-42c1-9040-566ead1be092)
+
+
+### Content designer view page
+
+![content-designer-view-element](https://github.com/user-attachments/assets/e8fbb1fc-3cb6-4582-aae6-0568637ad7df)
+
