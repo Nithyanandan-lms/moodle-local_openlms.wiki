@@ -86,7 +86,7 @@ It is the workspace where instructional designers create, organize, and customiz
 1. **Element Management:** Add, edit, reorder, and delete elements such as chapters, headings, paragraphs, images, videos, and interactive H5P content.
     Key features include:
 
-    - **Add (Circle Plus Icon)** Create new elements such as chapters, headings, paragraphs, images, videos, or interactive H5P content **by clicking the light grey circle with the plus icon**.
+    - **Add (Circle Plus Icon)** Create new elements such as chapters, headings, paragraphs, rich text, video time, or interactive H5P content **by clicking the light grey circle with the plus icon**.
     - **Edit:** Modify existing elements to update or improve content as needed.
     - **Delete:** Remove elements that are no longer required or relevant to the course.
     - **Reorder:** Change the sequence of elements to adjust the flow of content within the activity.
