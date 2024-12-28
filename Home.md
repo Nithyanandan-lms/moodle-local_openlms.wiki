@@ -94,7 +94,7 @@ It is the workspace where instructional designers create, organize, and customiz
     - **Visibility:** Control the visibility of elements, allowing you to hide or show content based on requirements or stages of the course.
     - **Duplicate:** Copy elements to easily reuse or create similar content across different sections.
 
-![content-designer-element-editor](https://github.com/user-attachments/assets/aa3d6ccf-153e-4a7e-91a6-8ed54b32b0f8)
+![content-designer-element-editor](https://github.com/user-attachments/assets/3667322a-8011-4cb0-ab04-94f0d914e40a)
 
 ![content-designer-view-element](https://github.com/user-attachments/assets/602b4ccf-ecbc-44fb-979f-4771b2abb434)
 
