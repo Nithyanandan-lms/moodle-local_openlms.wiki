@@ -440,6 +440,9 @@ A Question in Content Designer refers to an interactive element used to assess l
 ## Poll
 A Poll in Content Designer is an interactive element that allows learners or course participants to provide feedback or share their opinions on a specific question or topic. Polls are commonly used to gather data from learners, engage them in discussions, or get an understanding of their preferences and views on particular aspects of the course module.
 
+**Poll Report:**
+The Poll Report provides a summary of how users answered each question in a poll. The report typically includes statistics such as the number of responses and the users who chose each option.
+
 ![poll](https://github.com/user-attachments/assets/68a2ca22-d4ee-4d76-869d-56eaa79f7e26)
 
 1. **Question**
