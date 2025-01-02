@@ -116,9 +116,8 @@ The Element General Settings in Content Designer allow you to control the defaul
 1. **Visibility**
 
     This setting determines whether a specific element is visible to users.
-
-    1. Visible: The element is shown to users by default and is accessible during their interaction.
-    2. Hidden: The element is not displayed to users.
+    - **Visible:** The element is shown to users by default and is accessible during their interaction.
+    - **Hidden:** The element is not displayed to users.
 
 2. **Margin**
 
@@ -209,7 +208,6 @@ H5P allows the creation of rich, interactive content such as quizzes, games, vid
 
     The Save State Frequency setting determines how often the user's progress is saved, measured in seconds. This ensures that the user's current state is updated regularly for a seamless return experience.
 
-![h5p-global-setting](https://github.com/user-attachments/assets/f8e33a59-902b-4f1a-aa15-12df14ea3d1a)
 
 ## Paragraph
 Click on the **Paragraph** element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course module.
