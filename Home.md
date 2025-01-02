@@ -440,6 +440,8 @@ A Question in Content Designer refers to an interactive element used to assess l
 ## Poll
 A Poll in Content Designer is an interactive element that allows learners or course participants to provide feedback or share their opinions on a specific question or topic. Polls are commonly used to gather data from learners, engage them in discussions, or get an understanding of their preferences and views on particular aspects of the course module.
 
+![poll](https://github.com/user-attachments/assets/68a2ca22-d4ee-4d76-869d-56eaa79f7e26)
+
 1. **Question**
 
     Enter the main question or topic for the poll. This will be displayed to students above the options for selection, guiding them to provide their responses based on the question posed.
@@ -475,7 +477,7 @@ A Poll in Content Designer is an interactive element that allows learners or cou
     - **Yes:** The user must complete the poll before moving on to the next activity or chapter.
     - **No:** The user can skip the poll and continue to the next activity without completing it.
 
-![poll](https://github.com/user-attachments/assets/68a2ca22-d4ee-4d76-869d-56eaa79f7e26)
+![poll-view](https://github.com/user-attachments/assets/bad6dcb7-c1f0-48d6-ba08-486614359ce7)
 
 ## Rich Text
 Use the rich text editor to create and format content with a variety of styling options, including text formatting, lists, links, and media. The editor also supports file uploads, allowing you to add images, videos, and other media to enrich your content.
@@ -484,6 +486,8 @@ Use the rich text editor to create and format content with a variety of styling 
 
 ## Video Time
 The Videotime element in Content Designer allows instructional designers to integrate video-based activities into the course module structure. These settings provide flexibility in how video content is presented and interacted with by learners.
+
+![video-time](https://github.com/user-attachments/assets/edfc48a9-9120-4752-b3a4-11360612bb5e)
 
 1. **Course**
 
@@ -505,10 +509,12 @@ The Videotime element in Content Designer allows instructional designers to inte
     - **Yes:** The learner must watch the video in full before moving on to the next section or module in the course.
     - **No:** The learner can skip the video and continue with the course module without watching it.
 
-![video-time](https://github.com/user-attachments/assets/edfc48a9-9120-4752-b3a4-11360612bb5e)
+![video-time](https://github.com/user-attachments/assets/ce7780f6-847e-4ad8-a6e1-ea5aade74d29)
 
 ## Table of contents
 A Table of Contents (ToC) in Content Designer is a navigational element that provides an overview of the structure of a course module or chapter. It lists all the sections, chapters, and key content elements within the course, allowing learners to quickly locate and navigate to specific parts of the material.
+
+![toc](https://github.com/user-attachments/assets/a841c184-a030-425f-a7a6-83f2696564bd)
 
 1. **Intro text**
 
@@ -544,7 +550,7 @@ This setting helps users navigate the content efficiently based on their current
     - **Hidden:** The activity title is never shown in the sticky state, minimizing distractions.
     - **Hidden on Mobile:** The activity title is hidden in the sticky state only on mobile devices but remains visible on larger screens for better navigation.
 
-![toc](https://github.com/user-attachments/assets/a841c184-a030-425f-a7a6-83f2696564bd)
+![toc-view](https://github.com/user-attachments/assets/ca88c247-be2d-4d17-8bfa-5a4039c3625d)
 
 ![sticky-toc-element](https://github.com/user-attachments/assets/ad05655e-78cc-4027-8779-870e6f0c4213)
 
