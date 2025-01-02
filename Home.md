@@ -6,7 +6,9 @@ Content Designer is a specialized activity plugin for Moodle designed to enhance
 
 ## Content Designer (Paid version):
 
-Content Designer Pro expands on the basic version by offering additional elements and advanced features. It includes a variety of content types like interactive H5P activities, polls for feedback, and Video Time activities to integrate videos directly into the chapters. The Pro version enhances navigation by adding an outro element to conclude lessons, a table of contents for easy tracking, and customizable chapter completion modes, where students can manually or automatically mark chapters as completed. These features provide more flexibility and interactivity, improving both the design and the learner experience.
+Content Designer Pro expands on the basic version by offering additional elements and advanced features. It includes a variety of content types like polls for feedback, Questions, and Video Time activities to integrate videos directly into the chapters. The Pro version enhances navigation by adding elements such as a table of contents for easy tracking, along with customizable chapter completion modes, where students can manually or automatically mark chapters as completed. These features provide more flexibility and interactivity, improving both the design and the learner experience.
+
+Additionally, it includes activity completion with a condition that ensures users finish the content and meet the mandatory requirements for elements in the content designer.
 
 # Installation and initial setup
 
@@ -14,17 +16,16 @@ Content Designer Pro expands on the basic version by offering additional element
 
 You can install the Content designer plugin using the Moodle plugin installer. Here are the steps to follow:
 
-1. Download the "**Content designer**" plugin from the Moodle plugins repository.
+1. Download the "**Content designer**" plugin from the Moodle plugins repository or <a href="https://bdecent.de/product/content-designer-basic/">Content Designer</a> in Bdecent site.
 2. Log in to your Moodle site as an administrator.
 3. Go to "*`Site administration > Plugins > Install plugins`*".
 4. Upload the downloaded plugin ZIP file.
 5. Follow the prompts to install the plugin.
 6. Once the Content designer plugin is installed, you can configure it by going to Site Administration > Plugins > Activity Modules > Content designer.
-From there, you can set up the credit system, enable notifications, and customize the Content designer modules.
 
 Alternatively, you can also install the Content designer plugin manually. Here are the steps to follow:
 
-1. Download the "**Content designer**" plugin from the Moodle plugins repository
+1. Download the "**Content designer**" plugin from the Moodle plugins repository or <a href="https://bdecent.de/product/content-designer-basic/">Content Designer</a> in Bdecent site..
 2. Unzip the downloaded file.
 3. Upload the Content designer folder to the moodle/mod directory on your Moodle server.
 4. Log in to your Moodle site as an administrator.
@@ -57,7 +58,8 @@ The outro element wraps up lessons with images or motivational messages to encou
 # Content Editor
 It is the workspace where instructional designers create, organize, and customize course content within the Content Designer module. It provides a user-friendly interface with tools for adding and managing elements, ensuring the design aligns with learning objectives and branding standards.
 
-To access the content editor, go to the activity page and click the "Content Editor" link in the secondary navigation. The Editor page will then appear.
+To access the content editor page, go to the activity page and click the "Content Editor" link in the secondary navigation. The Editor page will then appear.<br>
+    - "*`Course > Content Designer Activity > Content Editor`*"
 
 1. **Element Management:** Add, edit, reorder, and delete elements such as chapters, headings, paragraphs, images, videos, and interactive H5P content.
     Key features include:
@@ -76,13 +78,8 @@ To access the content editor, go to the activity page and click the "Content Edi
 
 Content Designer includes global configuration options that allow organizations to standardize and streamline the design of their content. These configurations enable users to apply consistent styling, such as typography, color schemes, and animations, across all elements and chapters.
 
-To access the global settings for Content Designer, you need to log in as an administrator:
-
-    - Go to your Dashboard.
-    - Select Site Administration.
-    - Navigate to Plugins.
-    - Click on Activity Modules.
-    - Select Content Designer from the list.
+To access the global settings for Content Designer, you need to log in as an administrator:<br>
+   - "*`Dashboard > Site Administration > Plugins > Activity Modules > Content Designer`*"
 
 From here, you can adjust the global configuration options to standardize the design and functionality of content across the platform.
 
@@ -96,7 +93,7 @@ The Content Designer Module Settings allow administrators and instructional desi
     - **Sequential Navigation (default):** In this method, users must complete tasks in a predefined order. They are not able to skip over any mandatory steps and must follow the sequence until all elements are completed. This ensures that the user follows a structured flow.
     - **Free:** Here, users have the flexibility to move through tasks in any order. They can skip over mandatory steps or return to them later as needed, providing a more flexible approach to completing the process.
 
-![general-activity-setting](https://github.com/user-attachments/assets/744f80c8-ae96-4bfb-b34b-c1a079492152)
+![general-activity-global-setting](https://github.com/user-attachments/assets/c4f19002-03de-4d42-8e93-bd6f1b0eceae)
 
 ## Element general settings
 The Element General Settings in Content Designer allow you to control the default behavior and appearance of content elements within a chapter. These settings provide flexibility in customizing the way elements such as text, images, videos, and interactive components behave and appear across the course.
@@ -193,7 +190,7 @@ Click on the **Table of Contents (TOC)** element settings to view and customize 
 
 ![toc-global-setting](https://github.com/user-attachments/assets/1ba2acd8-698f-49c8-bbb0-6ad607db9d14)
 
-## Outro (Pro)
+## Outro
 Click on the **Outro** element settings to view and customize its specific options, allowing you to create the final element or section within a chapter or activity that provides closure to the content.
 
 ![outro-global-setting](https://github.com/user-attachments/assets/66483a06-1831-4aba-bbfe-54a16ecd0394)
