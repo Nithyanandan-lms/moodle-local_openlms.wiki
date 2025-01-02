@@ -63,8 +63,6 @@ To access the content editor page, go to the activity page and click the "Conten
 
 1. **Insert Element Popup:** To add elements on the edit page, click the Add (Plus icon). This will open the Insert Element Popup, where selecting an element will display its settings and add it to the edit page.
 
-![content-element-popup](https://github.com/user-attachments/assets/16e04e76-6884-4375-aa2f-71d343002750)
-
 2. **Element Management:** Add, edit, reorder, and delete elements such as chapters, headings, paragraphs, images, videos, and interactive H5P content.
     Key features include:
 
@@ -105,19 +103,33 @@ The Element General Settings in Content Designer allow you to control the defaul
 1. **Visibility:** This setting determines whether a specific element (e.g., a task, field, or section) is visible to users.
     1. Visible: The element is shown to users by default and is accessible during their interaction.
     2. Hidden: The element is not displayed to users.
+
 2. **Margin:** The margin refers to the space outside an element, creating distance between the element and surrounding content or other elements. Adjusting the margin allows you to control the spacing around an element, helping to position it relative to other elements and ensuring a balanced layout.
+
 3. **Padding:** The space between the content of an element (like text, images, or other elements) and its borders. Adjusting padding allows you to control the amount of internal spacing, which improves readability, aesthetics, and alignment within your designs.
+
 4. **Background color/gradient (above):** This feature allows you to add a color or gradient effect on top of the existing background, creating an overlay that enhances the visual style of the element. This is particularly useful when you want to create a layered effect or add subtle color transitions without altering the base background.
+
 5. **Background color/gradient (below):** This feature in Content Designer allows you to apply a background color or gradient specifically to the area below the content of an element. This helps create visual separation, depth, or an appealing design effect without affecting the content itself.
+
 6. ***Background image:** The Background Image feature allows you to set an image as the background of an element. This image will be displayed behind the content of the element, creating a visually rich backdrop that enhances the design.
+
 7. **Animation:** This feature allows you to apply an entrance animation to an element. This animation is triggered when the element first appears on the screen, either as the user scrolls into view or interacts with the content. It helps create a dynamic and engaging experience for users by drawing attention to new or important content as it loads.
+
 8. **Duration:** The Duration setting controls how long the entrance animation takes to complete, determining the speed at which the animation occurs. This setting is crucial for adjusting the pacing and emphasis of the animation, allowing you to create a more dynamic or subtle effect based on your design needs.
+
 9. **Delay:** This settings allows you to control the timing of when the entrance animation begins after the element comes into view. This feature is useful when you want to create a more controlled, timed effect, allowing the element to wait for a specific duration before it starts animating.
+
 10. **Direction:** The Direction setting allows you to apply scrolling effects to an element, making it move as the user scrolls through the page. This can create a dynamic, interactive experience that draws attention to specific content and adds a sense of motion to your design.
+
 11. **Speed:** The speed setting allows you to control how fast or slow an element moves when a scrolling effect is applied. This setting is crucial for fine-tuning the user experience, as it determines the pace at which the element will move as the user scrolls down the page.
+
 12. **Viewport:** The Viewport setting allows you to define when the scrolling effect should start based on how much of the element is visible within the user's viewport. This gives you more control over when the animation or scrolling effect is triggered, enhancing the user experience by ensuring the effect occurs at the most appropriate moment.
+
 13. **Hide on desktop:** The Hide on Desktop allows you to hide a specific element when the page is viewed on a desktop screen.
+
 14. **Hide on tablet:** The Hide on Tablet option allows you to hide a specific element when the page is viewed on a tablet screen.
+
 15. **Hide on mobile:** The Hide on Mobile option allows you to hide a specific element when the page is viewed on a mobile screen.
 
 ![Element-general-global-setting](https://github.com/user-attachments/assets/8d0dd5d6-2b79-449a-8aa2-da4106ca4412)
