@@ -74,6 +74,7 @@ To access the content editor page, go to the activity page and click the "Conten
 
     - **Add (Circle Plus Icon)** Create new elements such as chapters, headings, paragraphs, rich text, video time, or interactive H5P content **by clicking the light grey circle with the plus icon**.
     - **Edit:** Modify existing elements to update or improve content as needed.
+    - **Edit Title:** Change the title of the content element or section to align with updates or improvements.
     - **Delete:** Remove elements that are no longer required or relevant to the course module.
     - **Reorder:** Change the sequence of elements to adjust the flow of content within the activity.
     - **Visibility:** Control the visibility of elements, allowing you to hide or show content based on requirements or stages of the course module.
@@ -190,6 +191,26 @@ Click on the **Paragraph** element settings to view and customize its specific o
 
 ![heading-global-setting](https://github.com/user-attachments/assets/0c0b9741-8c9f-4aa9-b37e-1e9d49a6bc49)
 
+## Interactive content (H5P)
+H5P allows the creation of rich, interactive content such as quizzes, games, videos, presentations, and interactive learning objects. These elements are highly customizable and designed to enhance learner interaction and improve content engagement.
+
+1. **Mandatory**
+
+    The Mandatory setting allows you to specify whether completing an element is required to unlock the next one in the sequence. This helps in controlling the flow of content and guiding learners through the material in a structured manner.
+        - **Yes:** the user must finish the current element before they can move on to the next.
+        - **No:** the next element is available regardless of whether the current one is completed.
+    This setting is useful for creating a sequential flow, guiding users through the content step-by-step.
+
+2. **Save state**
+
+    The Save State feature automatically saves the user's progress, allowing them to return later and pick up right where they left off.
+
+3. **Save state frequency**
+
+    The Save State Frequency setting determines how often the user's progress is saved, measured in seconds. This ensures that the user's current state is updated regularly for a seamless return experience.
+
+    ![h5p](https://github.com/user-attachments/assets/64eb9f3d-2297-4ce2-a6f1-a71532f92f10)
+
 ## Paragraph
 Click on the **Paragraph** element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course module.
 
@@ -303,7 +324,7 @@ A Chapter in Content Designer is a primary organizational unit for structuring l
 
 1. **Visibility**
 
-    This setting determines whether a specific element (e.g., a task, field, or section) is visible to users.
+    This setting determines whether a specific element is visible to users.
         - ***Visible:*** The element is shown to users by default and is accessible during their interaction.
         - ***Hidden:*** The element is not displayed to users.
 
@@ -328,14 +349,6 @@ H5P allows the creation of rich, interactive content such as quizzes, games, vid
         - **Yes:** the user must finish the current element before they can move on to the next.
         - **No:** the next element is available regardless of whether the current one is completed.
     This setting is useful for creating a sequential flow, guiding users through the content step-by-step.
-
-2. **Save state**
-
-    The Save State feature automatically saves the user's progress, allowing them to return later and pick up right where they left off.
-
-3. **Save state frequency**
-
-    The Save State Frequency setting determines how often the user's progress is saved, measured in seconds. This ensures that the user's current state is updated regularly for a seamless return experience.
 
     ![h5p](https://github.com/user-attachments/assets/64eb9f3d-2297-4ce2-a6f1-a71532f92f10)
 
