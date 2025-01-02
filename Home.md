@@ -36,7 +36,7 @@ Alternatively, you can also install the Content designer plugin manually. Here a
 
 **Robust content editor:**
 
-Content Designer is an easy-to-use tool for creating and managing learning content. It lets users combine text, images, videos, and interactive elements to make the activity engaging. With features like collaborative editing and a chapter-based structure, it helps organize content and allows users to edit and customize the activity to fit their needs.
+Content Designer is an easy-to-use tool for creating and managing learning content. It lets users combine text, images, videos, and interactive elements to make the content engaging. With features like collaborative editing and a chapter-based structure, it helps organize content and allows users to edit and customize the content to fit their needs.
 
 **Appearance:**
 
@@ -46,13 +46,13 @@ Creating a good user experience involves clear headings, animations for dynamic 
 
 Tracking and completion requirements help manage learner progress. Students may need to complete tasks like quizzes or videos before moving on, with a progress bar showing their status. Activities can be marked complete when opened or based on specific conditions. Detailed reports track progress and time spent on each activity.
 
-**Element Types: (Pro)**
+**Element Types:**
 
 Different elements help organize and improve your content. Headings structure text for clarity, while paragraphs keep it readable. Rich text allows for formatting and adding media like images and videos. H5Ps bring in interactive elements, polls gather feedback, and questions offer quizzes. Video Time activities let you include video-based content in your chapters.
 
-**Navigation: (Pro)**
+**Navigation:**
 
-The outro element wraps up activity with images or motivational messages to encourage students. A table of contents shows all chapters, helping students track progress and resume easily. Navigation controls can block access to future content until mandatory sections are completed. Chapter completion can be manual or automatic, based on the material finished.
+The outro element concludes the content by displaying images or messages to students. A table of contents shows all chapters, helping students track progress and resume easily. Navigation controls can block access to future content until mandatory sections are completed. Chapter completion can be manual or automatic, based on the activities finished.
 
 
 # Content Editor
