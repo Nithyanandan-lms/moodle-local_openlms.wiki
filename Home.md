@@ -96,7 +96,7 @@ The Content Designer Module Settings allow administrators and instructional desi
     - **Sequential Navigation (default):** In this method, users must complete tasks in a predefined order. They are not able to skip over any mandatory steps and must follow the sequence until all elements are completed. This ensures that the user follows a structured flow.
     - **Free:** Here, users have the flexibility to move through tasks in any order. They can skip over mandatory steps or return to them later as needed, providing a more flexible approach to completing the process.
 
-![general-activity-global-setting](https://github.com/user-attachments/assets/c4f19002-03de-4d42-8e93-bd6f1b0eceae)
+![general-activity-setting](https://github.com/user-attachments/assets/744f80c8-ae96-4bfb-b34b-c1a079492152)
 
 ## Element general settings
 The Element General Settings in Content Designer allow you to control the default behavior and appearance of content elements within a chapter. These settings provide flexibility in customizing the way elements such as text, images, videos, and interactive components behave and appear across the course.
