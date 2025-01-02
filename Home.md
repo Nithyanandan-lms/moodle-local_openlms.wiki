@@ -598,3 +598,8 @@ The Outro in Content Designer is the final element or section within a chapter o
 
 ![content-designer-view-element](https://github.com/user-attachments/assets/e8fbb1fc-3cb6-4582-aae6-0568637ad7df)
 
+## Content Designer Reports
+
+Content Designer Reports provide valuable insights into how students interact with learning materials. These reports track student progress, showing completed activities and the last access time for each activity. They help instructors monitor learner engagement and ensure that all required tasks are finished. Reports can be customized to focus on specific students, offering a detailed overview of performance and progress throughout the course module.
+
+![content-designer-report](https://github.com/user-attachments/assets/417fe0f3-2483-4a94-b717-1f32caf5830c)
