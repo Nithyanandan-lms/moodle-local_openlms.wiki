@@ -100,7 +100,7 @@ The Content Designer Module Settings allow administrators and instructional desi
 ## Element general settings
 The Element General Settings in Content Designer allow you to control the default behavior and appearance of content elements within a chapter. These settings provide flexibility in customizing the way elements such as text, images, videos, and interactive components behave and appear across the course.
 
-1. **Visibility:** This setting determines whether a specific element (e.g., a task, field, or section) is visible to users.
+1. **Visibility:** This setting determines whether a specific element is visible to users.
     1. Visible: The element is shown to users by default and is accessible during their interaction.
     2. Hidden: The element is not displayed to users.
 
