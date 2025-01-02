@@ -65,6 +65,8 @@ To access the content editor page, go to the activity page and click the "Conten
 
     To add elements on the edit page, click the Add (Plus icon). This will open the Insert Element Popup, where selecting an element will display its settings and add it to the edit page.
 
+![content-element-popup](https://github.com/user-attachments/assets/aa0a196f-bdbc-4d58-ab18-a3dfa48907c2)
+
 2. **Element Management**
 
     Add, edit, reorder, and delete elements such as chapters, headings, paragraphs, images, videos, and interactive H5P content.
