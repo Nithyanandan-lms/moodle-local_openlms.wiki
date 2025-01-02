@@ -209,7 +209,7 @@ H5P allows the creation of rich, interactive content such as quizzes, games, vid
 
     The Save State Frequency setting determines how often the user's progress is saved, measured in seconds. This ensures that the user's current state is updated regularly for a seamless return experience.
 
-![h5p-global-setting](https://github.com/user-attachments/assets/f0f23534-7a88-419a-af26-96477115f59c)
+    ![h5p](https://github.com/user-attachments/assets/64eb9f3d-2297-4ce2-a6f1-a71532f92f10)
 
 ## Paragraph
 Click on the **Paragraph** element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course module.
@@ -325,8 +325,8 @@ A Chapter in Content Designer is a primary organizational unit for structuring l
 1. **Visibility**
 
     This setting determines whether a specific element is visible to users.
-        - ***Visible:*** The element is shown to users by default and is accessible during their interaction.
-        - ***Hidden:*** The element is not displayed to users.
+    - ***Visible:*** The element is shown to users by default and is accessible during their interaction.
+    - ***Hidden:*** The element is not displayed to users.
 
 2. **Display title**
 
@@ -335,8 +335,8 @@ A Chapter in Content Designer is a primary organizational unit for structuring l
 3. **Completion mode**
 
     The Completion Mode setting defines how chapters are marked as completed by learners.
-        - ***Manual mode:*** The students must click a "Mark as Complete" button to indicate they've finished the chapter.
-        - ***Automatic mode:*** The chapters are automatically marked as complete when the student scrolls past them, and as soon as the next chapter becomes visible, the previous one is marked as complete.
+    - ***Manual mode:*** The students must click a "Mark as Complete" button to indicate they've finished the chapter.
+    - ***Automatic mode:*** The chapters are automatically marked as complete when the student scrolls past them, and as soon as the next chapter becomes visible, the previous one is marked as complete.
 
 ![chapter](https://github.com/user-attachments/assets/fae4e950-371d-42c6-bec9-50beb17b5ad8)
 
@@ -346,8 +346,8 @@ H5P allows the creation of rich, interactive content such as quizzes, games, vid
 1. **Mandatory**
 
     The Mandatory setting allows you to specify whether completing an element is required to unlock the next one in the sequence. This helps in controlling the flow of content and guiding learners through the material in a structured manner.
-        - **Yes:** the user must finish the current element before they can move on to the next.
-        - **No:** the next element is available regardless of whether the current one is completed.
+    - **Yes:** the user must finish the current element before they can move on to the next.
+    - **No:** the next element is available regardless of whether the current one is completed.
     This setting is useful for creating a sequential flow, guiding users through the content step-by-step.
 
     ![h5p](https://github.com/user-attachments/assets/64eb9f3d-2297-4ce2-a6f1-a71532f92f10)
@@ -358,28 +358,28 @@ A Heading in Content Designer refers to a textual element used to introduce or o
 1. **Heading**
 
     The Heading option allows you to choose between two heading types to structure your content effectively.
-        - **Main Heading (H2):** It is a larger, prominent heading ideal for main sections or titles.
-        - **Sub Heading (H3):** It is slightly smaller and suited for subsections or supporting information.
+    - **Main Heading (H2):** It is a larger, prominent heading ideal for main sections or titles.
+    - **Sub Heading (H3):** It is slightly smaller and suited for subsections or supporting information.
 
 2. **Target**
 
     The Target setting determines how a link attached to a heading will open when clicked.
-        - **Same Window:** Opens the link in the current browser tab, replacing the existing page.
-        - **New Window:** Opens the link in a new browser tab, allowing users to view the link without leaving the current page.
+    - **Same Window:** Opens the link in the current browser tab, replacing the existing page.
+    - **New Window:** Opens the link in a new browser tab, allowing users to view the link without leaving the current page.
 
 3. **Horizontal Alignment**
 
     The Horizontal Alignment setting allows you to position text horizontally within an element.
-        - **Left:** Aligns the text to the left side.
-        - **Center:** Centers the text within the element.
-        - **Right:** Aligns the text to the right side.
+    - **Left:** Aligns the text to the left side.
+    - **Center:** Centers the text within the element.
+    - **Right:** Aligns the text to the right side.
 
 4. **Vertical Alignment**
 
     The Vertical Alignment setting allows you to position text vertically within an element.
-        - **Top:** Aligns the text to the top of the element.
-        - **Middle:** Centers the text vertically within the element.
-        - **Bottom:** Aligns the text to the bottom of the element.
+    - **Top:** Aligns the text to the top of the element.
+    - **Middle:** Centers the text vertically within the element.
+    - **Bottom:** Aligns the text to the bottom of the element.
 
 ![heading](https://github.com/user-attachments/assets/905ba9b3-4abd-42c1-8e0b-cda405bcbec6)
 
@@ -389,16 +389,16 @@ A Paragraph in Content Designer is a content element used to present blocks of t
 1. **Horizontal Alignment**
 
     The Horizontal Alignment setting allows you to position text horizontally within an element.
-        - **Left:** Aligns the text to the left side.
-        - **Center:** Centers the text within the element.
-        - **Right:** Aligns the text to the right side.
+    - **Left:** Aligns the text to the left side.
+    - **Center:** Centers the text within the element.
+    - **Right:** Aligns the text to the right side.
 
 2. **Vertical Alignment**
 
     The Vertical Alignment setting allows you to position text vertically within an element.
-        - **Top:** Aligns the text to the top of the element.
-        - **Middle:** Centers the text vertically within the element.
-        - **Bottom:** Aligns the text to the bottom of the element.
+    - **Top:** Aligns the text to the top of the element.
+    - **Middle:** Centers the text vertically within the element.
+    - **Bottom:** Aligns the text to the bottom of the element.
 
 ![paragraph](https://github.com/user-attachments/assets/a2def453-2345-4d25-94d8-ddacd1d99bed)
 
@@ -423,19 +423,19 @@ A Question in Content Designer refers to an interactive element used to assess l
 
     It determines how questions are presented, answered, and how the system handles responses.
     Refer to the Moodle documentation on <a href="https://docs.moodle.org/405/en/Question_behaviours#How_questions_behave">Question Behaviours.</a>
-        - **Adaptive mode**
-        - **Adaptive mode (no penalties)**
-        - **Deferred feedback**
-        - **Deferred feedback with CBM**
-        - **Immediate feedback**
-        - **Immediate feedback with CBM**
-        - **Interactive with multiple tries**
+    - **Adaptive mode**
+    - **Adaptive mode (no penalties)**
+    - **Deferred feedback**
+    - **Deferred feedback with CBM**
+    - **Immediate feedback**
+    - **Immediate feedback with CBM**
+    - **Interactive with multiple tries**
 
 5. **Mandatory**
 
     The Mandatory setting allows you to specify whether completing an element is required to unlock the next one in the sequence. This helps in controlling the flow of content and guiding learners through the material in a structured manner.
-        - **Yes:** the user must finish the current element before they can move on to the next.
-        - **No:** the next element is available regardless of whether the current one is completed.
+    - **Yes:** the user must finish the current element before they can move on to the next.
+    - **No:** the next element is available regardless of whether the current one is completed.
 
 ![question](https://github.com/user-attachments/assets/87957fdf-183d-4c9b-adc9-424b91cbdfeb)
 
@@ -457,7 +457,6 @@ A Poll in Content Designer is an interactive element that allows learners or cou
 4. **Results**
 
     Decide when and how the poll results will be shown to students. This could include displaying the results immediately after submission or at a later time, depending on your preference for transparency and engagement.
-
     - **Hidden:** Results will not be shown to students after they submit their poll response.
     - **Displayed always:** Results will always be visible to students, even before they submit their answers.
     - **Displayed after their own rating:** Results will only be displayed after students have rated their own response or submitted their answer.
@@ -465,7 +464,6 @@ A Poll in Content Designer is an interactive element that allows learners or cou
 5. **Update Rating**
 
     This option allows you to determine if the poll results or responses should affect any ratings or feedback within the course module. You can configure whether responses are used to update the learner's progress or score.
-
     - **Enabled:** Poll results or responses will be used to update ratings or feedback within the course module.
     - **Disabled:** Poll results will not affect any ratings or course module feedback.
 
@@ -476,7 +474,6 @@ A Poll in Content Designer is an interactive element that allows learners or cou
 7. **Mandatory**
 
     This setting determines whether completing the poll is required before the user can proceed to the next section or activity.
-
     - **Yes:** The user must complete the poll before moving on to the next activity or chapter.
     - **No:** The user can skip the poll and continue to the next activity without completing it.
 
