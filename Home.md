@@ -187,7 +187,7 @@ Click on the **Chapter** element settings to view and customize its specific opt
 ![chapter-global-setting](https://github.com/user-attachments/assets/06a895e6-ada8-424c-a012-87bd5c0f7549)
 
 ## Heading
-Click on the **Paragraph** element settings to view and customize its specific options, allowing you to adjust the textual element used to introduce or organize sections of content within a chapter or activity.
+Click on the **Heading** element settings to view and customize its specific options, allowing you to adjust the textual element used to introduce or organize sections of content within a chapter or activity.
 
 ![heading-global-setting](https://github.com/user-attachments/assets/0c0b9741-8c9f-4aa9-b37e-1e9d49a6bc49)
 
@@ -203,32 +203,32 @@ A Question in Content Designer refers to an interactive element used to assess l
 
     It determines how questions are presented, answered, and how the system handles responses.
     Refer to the Moodle documentation on <a href="https://docs.moodle.org/405/en/Question_behaviours#How_questions_behave">Question Behaviours.</a>
-        - **Adaptive mode**
-        - **Adaptive mode (no penalties)**
-        - **Deferred feedback**
-        - **Deferred feedback with CBM**
-        - **Immediate feedback**
-        - **Immediate feedback with CBM**
-        - **Interactive with multiple tries**
+    - **Adaptive mode**
+    - **Adaptive mode (no penalties)**
+    - **Deferred feedback**
+    - **Deferred feedback with CBM**
+    - **Immediate feedback**
+    - **Immediate feedback with CBM**
+    - **Interactive with multiple tries**
 
 2. **Mandatory**
 
     The Mandatory setting allows you to specify whether completing an element is required to unlock the next one in the sequence. This helps in controlling the flow of content and guiding learners through the material in a structured manner.
-        - **Yes:** the user must finish the current element before they can move on to the next.
-        - **No:** the next element is available regardless of whether the current one is completed.
+    - **Yes:** the user must finish the current element before they can move on to the next.
+    - **No:** the next element is available regardless of whether the current one is completed.
 
 3. **Whether correct**
 
     Whether correct decides if students should be shown whether their response to an embedded question was correct.
-        - **Shown:** students will see feedback like "Correct," "Partially correct," or "Incorrect," along with colored highlights indicating their answer's correctness.
-        - **Not Shown:** this feedback and highlighting are not displayed, meaning students won't immediately know if their answer was right or wrong.
+    - **Shown:** students will see feedback like "Correct," "Partially correct," or "Incorrect," along with colored highlights indicating their answer's correctness.
+    - **Not Shown:** this feedback and highlighting are not displayed, meaning students won't immediately know if their answer was right or wrong.
 
 4. **Marks**
 
     It determines whether numerical mark information should be displayed for embedded questions.
-        - **Not shown:** No mark information is displayed.
-        - **Show max mark only:** Only the maximum possible mark for the question is shown.
-        - **Show mark and max:** Both the student's current mark and the maximum possible mark are displayed.
+    - **Not shown:** No mark information is displayed.
+    - **Show max mark only:** Only the maximum possible mark for the question is shown.
+    - **Show mark and max:** Both the student's current mark and the maximum possible mark are displayed.
 
 5. **Decimal places in grades**
 
@@ -237,26 +237,26 @@ A Question in Content Designer refers to an interactive element used to assess l
 6. **Specific feedback**
 
     It controls whether personalized feedback based on the student's response is displayed for embedded questions.
-        - **Shown:** The student will see feedback about their answer, indicating whether it was correct, partially correct, or incorrect.
-        - **Not shown:** No feedback will be displayed, so the student won't receive specific comments on their response.
+    - **Shown:** The student will see feedback about their answer, indicating whether it was correct, partially correct, or incorrect.
+    - **Not shown:** No feedback will be displayed, so the student won't receive specific comments on their response.
 
 7. **General feedback**
 
     General feedback determines whether overall feedback for the question is displayed by default in embedded questions.
-        - **Shown:** The student will see general feedback after answering the question, which can include explanations, tips, or additional information.
-        - **Not shown:** General feedback will not be displayed, so the student will not receive any additional information after answering the question.
+    - **Shown:** The student will see general feedback after answering the question, which can include explanations, tips, or additional information.
+    - **Not shown:** General feedback will not be displayed, so the student will not receive any additional information after answering the question.
 
 8. **Right answer**
 
     Right answer determines whether the correct answer is automatically displayed by default for embedded questions. It is recommended to use general feedback for explanations rather than showing the correct answer directly, as this approach promotes deeper learning and understanding.
-        - **Shown:** The correct answer will be displayed automatically after the question is answered.
-        - **Not shown:** The correct answer will not be displayed, encouraging question authors to provide explanations in the general feedback instead.
+    - **Shown:** The correct answer will be displayed automatically after the question is answered.
+    - **Not shown:** The correct answer will not be displayed, encouraging question authors to provide explanations in the general feedback instead.
 
 9. **Response history**
 
     It determines whether a table displaying the history of a student's responses is shown by default for embedded questions.
-        - **Shown:** Students can view a table that records their previous responses, attempts, and any changes made during the activity.
-        - **Not shown:** The response history table will not be displayed, so students will not have access to a record of their past attempts.
+    - **Shown:** Students can view a table that records their previous responses, attempts, and any changes made during the activity.
+    - **Not shown:** The response history table will not be displayed, so students will not have access to a record of their past attempts.
 
 10. **Force language**
 
@@ -304,8 +304,8 @@ A Chapter in Content Designer is a primary organizational unit for structuring l
 1. **Visibility**
 
     This setting determines whether a specific element (e.g., a task, field, or section) is visible to users.
-        - ***Visible:*** The element is shown to users by default and is accessible during their interaction.
-        - ***Hidden:*** The element is not displayed to users.
+    - ***Visible:*** The element is shown to users by default and is accessible during their interaction.
+    - ***Hidden:*** The element is not displayed to users.
 
 2. **Display title**
     
@@ -314,8 +314,8 @@ A Chapter in Content Designer is a primary organizational unit for structuring l
 3. **Completion mode**
 
     The Completion Mode setting defines how chapters are marked as completed by learners.
-        - ***Manual mode:*** The students must click a "Mark as Complete" button to indicate they've finished the chapter.
-        - ***Automatic mode:*** The chapters are automatically marked as complete when the student scrolls past them, and as soon as the next chapter becomes visible, the previous one is marked as complete.
+    - ***Manual mode:*** The students must click a "Mark as Complete" button to indicate they've finished the chapter.
+    - ***Automatic mode:*** The chapters are automatically marked as complete when the student scrolls past them, and as soon as the next chapter becomes visible, the previous one is marked as complete.
 
 ![chapter](https://github.com/user-attachments/assets/fae4e950-371d-42c6-bec9-50beb17b5ad8)
 
@@ -325,8 +325,8 @@ H5P allows the creation of rich, interactive content such as quizzes, games, vid
 1. **Mandatory**
 
     The Mandatory setting allows you to specify whether completing an element is required to unlock the next one in the sequence. This helps in controlling the flow of content and guiding learners through the material in a structured manner.
-        - **Yes:** the user must finish the current element before they can move on to the next.
-        - **No:** the next element is available regardless of whether the current one is completed.
+    - **Yes:** the user must finish the current element before they can move on to the next.
+    - **No:** the next element is available regardless of whether the current one is completed.
     This setting is useful for creating a sequential flow, guiding users through the content step-by-step.
 
 2. **Save state**
@@ -345,28 +345,28 @@ A Heading in Content Designer refers to a textual element used to introduce or o
 1. **Heading**
 
     The Heading option allows you to choose between two heading types to structure your content effectively.
-        - **Main Heading (H2):** It is a larger, prominent heading ideal for main sections or titles.
-        - **Sub Heading (H3):** It is slightly smaller and suited for subsections or supporting information.
+    - **Main Heading (H2):** It is a larger, prominent heading ideal for main sections or titles.
+    - **Sub Heading (H3):** It is slightly smaller and suited for subsections or supporting information.
 
 2. **Target**
 
     The Target setting determines how a link attached to a heading will open when clicked.
-        - **Same Window:** Opens the link in the current browser tab, replacing the existing page.
-        - **New Window:** Opens the link in a new browser tab, allowing users to view the link without leaving the current page.
+    - **Same Window:** Opens the link in the current browser tab, replacing the existing page.
+    - **New Window:** Opens the link in a new browser tab, allowing users to view the link without leaving the current page.
 
 3. **Horizontal Alignment**
 
     The Horizontal Alignment setting allows you to position text horizontally within an element.
-        - **Left:** Aligns the text to the left side.
-        - **Center:** Centers the text within the element.
-        - **Right:** Aligns the text to the right side.
+    - **Left:** Aligns the text to the left side.
+    - **Center:** Centers the text within the element.
+    - **Right:** Aligns the text to the right side.
 
 4. **Vertical Alignment**
 
     The Vertical Alignment setting allows you to position text vertically within an element.
-        - **Top:** Aligns the text to the top of the element.
-        - **Middle:** Centers the text vertically within the element.
-        - **Bottom:** Aligns the text to the bottom of the element.
+    - **Top:** Aligns the text to the top of the element.
+    - **Middle:** Centers the text vertically within the element.
+    - **Bottom:** Aligns the text to the bottom of the element.
 
 ![heading](https://github.com/user-attachments/assets/905ba9b3-4abd-42c1-8e0b-cda405bcbec6)
 
@@ -376,16 +376,16 @@ A Paragraph in Content Designer is a content element used to present blocks of t
 1. **Horizontal Alignment**
 
     The Horizontal Alignment setting allows you to position text horizontally within an element.
-        - **Left:** Aligns the text to the left side.
-        - **Center:** Centers the text within the element.
-        - **Right:** Aligns the text to the right side.
+    - **Left:** Aligns the text to the left side.
+    - **Center:** Centers the text within the element.
+    - **Right:** Aligns the text to the right side.
 
 2. **Vertical Alignment**
 
     The Vertical Alignment setting allows you to position text vertically within an element.
-        - **Top:** Aligns the text to the top of the element.
-        - **Middle:** Centers the text vertically within the element.
-        - **Bottom:** Aligns the text to the bottom of the element.
+    - **Top:** Aligns the text to the top of the element.
+    - **Middle:** Centers the text vertically within the element.
+    - **Bottom:** Aligns the text to the bottom of the element.
 
 ![paragraph](https://github.com/user-attachments/assets/a2def453-2345-4d25-94d8-ddacd1d99bed)
 
@@ -410,19 +410,19 @@ A Question in Content Designer refers to an interactive element used to assess l
 
     It determines how questions are presented, answered, and how the system handles responses.
     Refer to the Moodle documentation on <a href="https://docs.moodle.org/405/en/Question_behaviours#How_questions_behave">Question Behaviours.</a>
-        - **Adaptive mode**
-        - **Adaptive mode (no penalties)**
-        - **Deferred feedback**
-        - **Deferred feedback with CBM**
-        - **Immediate feedback**
-        - **Immediate feedback with CBM**
-        - **Interactive with multiple tries**
+    - **Adaptive mode**
+    - **Adaptive mode (no penalties)**
+    - **Deferred feedback**
+    - **Deferred feedback with CBM**
+    - **Immediate feedback**
+    - **Immediate feedback with CBM**
+    - **Interactive with multiple tries**
 
 5. **Mandatory**
 
     The Mandatory setting allows you to specify whether completing an element is required to unlock the next one in the sequence. This helps in controlling the flow of content and guiding learners through the material in a structured manner.
-        - **Yes:** the user must finish the current element before they can move on to the next.
-        - **No:** the next element is available regardless of whether the current one is completed.
+    - **Yes:** the user must finish the current element before they can move on to the next.
+    - **No:** the next element is available regardless of whether the current one is completed.
 
 ![question](https://github.com/user-attachments/assets/87957fdf-183d-4c9b-adc9-424b91cbdfeb)
 
