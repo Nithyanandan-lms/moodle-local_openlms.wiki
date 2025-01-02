@@ -484,6 +484,8 @@ A Poll in Content Designer is an interactive element that allows learners or cou
 
 The Poll Report provides a summary of how users answered each question in a poll. It includes statistics such as poll options, the number of responses and the users who selected each option. You can view the poll reports by clicking the calendar icon of the Poll element on the Content Editor page.
 
+![poll-report](https://github.com/user-attachments/assets/f09bff7d-afc0-48d8-a20f-b308a83de85a)
+
 ## Rich Text
 
 Use the rich text editor to create and format content with a variety of styling options, including text formatting, lists, links, and media. The editor also supports file uploads, allowing you to add images, videos, and other media to enrich your content.
