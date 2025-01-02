@@ -56,7 +56,7 @@ The outro element concludes the content by displaying images or messages to stud
 
 
 # Content Editor
-It is the workspace where instructional designers create, organize, and customize course content within the Content Designer module. It provides a user-friendly interface with tools for adding and managing elements, ensuring the design aligns with learning objectives and branding standards.
+It is the workspace where instructional designers create, organize, and customize course module content within the Content Designer module. It provides a user-friendly interface with tools for adding and managing elements, ensuring the design aligns with learning objectives and branding standards.
 
 To access the content editor page, go to the activity page and click the "Content Editor" link in the secondary navigation. The Editor page will then appear.<br>
     - "*`Course > Content Designer Activity > Content Editor`*"
@@ -74,9 +74,9 @@ To access the content editor page, go to the activity page and click the "Conten
 
     - **Add (Circle Plus Icon)** Create new elements such as chapters, headings, paragraphs, rich text, video time, or interactive H5P content **by clicking the light grey circle with the plus icon**.
     - **Edit:** Modify existing elements to update or improve content as needed.
-    - **Delete:** Remove elements that are no longer required or relevant to the course.
+    - **Delete:** Remove elements that are no longer required or relevant to the course module.
     - **Reorder:** Change the sequence of elements to adjust the flow of content within the activity.
-    - **Visibility:** Control the visibility of elements, allowing you to hide or show content based on requirements or stages of the course.
+    - **Visibility:** Control the visibility of elements, allowing you to hide or show content based on requirements or stages of the course module.
     - **Duplicate:** Copy elements to easily reuse or create similar content across different sections.
     - **Report (Poll):** Generate detailed reports for polls to analyze responses, participation, and trends.
 
@@ -97,20 +97,20 @@ The Content Designer Module Settings allow administrators and instructional desi
 
 1. **Navigation Method**
 
-    The navigation method in Content Designer determines how learners interact with and progress through the course content. It defines whether learners must follow a predefined sequence or have the freedom to navigate the course as they choose.
+    The navigation method in Content Designer determines how learners interact with and progress through the course module content. It defines whether learners must follow a predefined sequence or have the freedom to navigate the course module as they choose.
 
     - **Sequential Navigation (default)**
 
         In this method, users must complete tasks in a predefined order. They are not able to skip over any mandatory steps and must follow the sequence until all elements are completed. This ensures that the user follows a structured flow.
 
     - **Free**
-    
+
         Here, users have the flexibility to move through tasks in any order. They can skip over mandatory steps or return to them later as needed, providing a more flexible approach to completing the process.
 
 ![general-activity-global-setting](https://github.com/user-attachments/assets/c4f19002-03de-4d42-8e93-bd6f1b0eceae)
 
 ## Element general settings
-The Element General Settings in Content Designer allow you to control the default behavior and appearance of content elements within a chapter. These settings provide flexibility in customizing the way elements such as text, images, videos, and interactive components behave and appear across the course.
+The Element General Settings in Content Designer allow you to control the default behavior and appearance of content elements within a chapter. These settings provide flexibility in customizing the way elements such as text, images, videos, and interactive components behave and appear across the course module.
 
 1. **Visibility**
 
@@ -119,10 +119,9 @@ The Element General Settings in Content Designer allow you to control the defaul
     1. Visible: The element is shown to users by default and is accessible during their interaction.
     2. Hidden: The element is not displayed to users.
 
-2. **Margin** 
+2. **Margin**
 
-    The margin refers to the space outside an element, creating distance between the element and surrounding content or other elements. Adjusting the 
-    margin allows you to control the spacing around an element, helping to position it relative to other elements and ensuring a balanced layout.
+    The margin refers to the space outside an element, creating distance between the element and surrounding content or other elements. Adjusting the margin allows you to control the spacing around an element, helping to position it relative to other elements and ensuring a balanced layout.
 
 3. **Padding**
 
@@ -136,11 +135,11 @@ The Element General Settings in Content Designer allow you to control the defaul
 
     This feature in Content Designer allows you to apply a background color or gradient specifically to the area below the content of an element. This helps create visual separation, depth, or an appealing design effect without affecting the content itself.
 
-6. **Background image** 
+6. **Background image**
 
     The Background Image feature allows you to set an image as the background of an element. This image will be displayed behind the content of the element, creating a visually rich backdrop that enhances the design.
 
-7. **Animation** 
+7. **Animation**
 
     This feature allows you to apply an entrance animation to an element. This animation is triggered when the element first appears on the screen, either as the user scrolls into view or interacts with the content. It helps create a dynamic and engaging experience for users by drawing attention to new or important content as it loads.
 
@@ -165,11 +164,11 @@ The Element General Settings in Content Designer allow you to control the defaul
     The Viewport setting allows you to define when the scrolling effect should start based on how much of the element is visible within the user's viewport. This gives you more control over when the animation or scrolling effect is triggered, enhancing the user experience by ensuring the effect occurs at the most appropriate moment.
 
 13. **Hide on desktop**
-    
+
     The Hide on Desktop allows you to hide a specific element when the page is viewed on a desktop screen.
 
 14. **Hide on tablet**
-    
+
     The Hide on Tablet option allows you to hide a specific element when the page is viewed on a tablet screen.
 
 15. **Hide on mobile**
@@ -182,22 +181,27 @@ The Element General Settings in Content Designer allow you to control the defaul
 The Global Elements Settings allow you to define the default behavior and appearance of various content elements across all chapters and activities, ensuring consistency and alignment with your organization's design standards. These settings control the layout, styling, and functionality of each element type, and can be customized globally for a unified learning experience.
 
 ## Chapter
-Click on the **Chapter** element settings to view and customize its specific options, allowing you to create and organize the chapter within your course design.
+Click on the **Chapter** element settings to view and customize its specific options, allowing you to create and organize the chapter within your course module design.
 
 ![chapter-global-setting](https://github.com/user-attachments/assets/06a895e6-ada8-424c-a012-87bd5c0f7549)
 
 ## Heading
-Click on the **Heading** element settings to view and customize its specific options, allowing you to adjust the textual element used to introduce or organize sections of content within a chapter or activity.
+Click on the **Paragraph** element settings to view and customize its specific options, allowing you to adjust the textual element used to introduce or organize sections of content within a chapter or activity.
 
 ![heading-global-setting](https://github.com/user-attachments/assets/0c0b9741-8c9f-4aa9-b37e-1e9d49a6bc49)
 
 ## Paragraph
-Click on the **Paragraph** element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course.
+Click on the **Paragraph** element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course module.
 
 ![paragraph-global-setting](https://github.com/user-attachments/assets/63b61811-a1ca-43df-a5a7-38d2f9a63ad6)
 
-## Question
-A Question in Content Designer refers to an interactive element used to assess learner understanding and engagement with the course content. Questions can be included at various points throughout a course to reinforce key concepts, check comprehension, or provide learners with opportunities to apply what they have learned.
+## Outro
+Click on the **Outro** element settings to view and customize its specific options, allowing you to create the final element or section within a chapter or activity that provides closure to the content.
+
+![outro-global-setting](https://github.com/user-attachments/assets/66483a06-1831-4aba-bbfe-54a16ecd0394)
+
+## Question (Pro)
+A Question in Content Designer refers to an interactive element used to assess learner understanding and engagement with the course module content. Questions can be included at various points throughout a course module to reinforce key concepts, check comprehension, or provide learners with opportunities to apply what they have learned.
 
 1. **How the question behaves**
 
@@ -260,20 +264,16 @@ A Question in Content Designer refers to an interactive element used to assess l
 
 10. **Force language**
 
-    This setting allows a specific language to be enforced within a Moodle course. When enabled, the course interface will appear in the selected language for all participants, regardless of the language preferences set in their personal profiles.
+    This setting allows a specific language to be enforced within a Moodle course module. When enabled, the course module interface will appear in the selected language for all participants, regardless of the language preferences set in their personal profiles.
     Refer to the Moodle documentation on <a href="https://docs.moodle.org/405/en/Course_settings#Force_language">Force Language</a>
 
 ![question-global-setting](https://github.com/user-attachments/assets/48d60287-1bc6-45f7-9939-c55ccb98f6dd)
 
 ## Table of contents (Pro)
-Click on the **Table of Contents (TOC)** element settings to view and customize its specific options, an element that provides an overview of the structure of a course or chapter.
+Click on the **Table of Contents (TOC)** element settings to view and customize its specific options, an element that provides an overview of the structure of a course module or chapter.
 
 ![toc-global-setting](https://github.com/user-attachments/assets/1ba2acd8-698f-49c8-bbb0-6ad607db9d14)
 
-## Outro
-Click on the **Outro** element settings to view and customize its specific options, allowing you to create the final element or section within a chapter or activity that provides closure to the content.
-
-![outro-global-setting](https://github.com/user-attachments/assets/66483a06-1831-4aba-bbfe-54a16ecd0394)
 
 # Content designer module settings
 
@@ -281,7 +281,7 @@ The Content Designer Module Settings allow administrators and instructional desi
 
 1. **Navigation Method**
 
-    The navigation method in Content Designer determines how learners interact with and progress through the course content. It defines whether learners must follow a predefined sequence or have the freedom to navigate the course as they choose.
+    The navigation method in Content Designer determines how learners interact with and progress through the course module content. It defines whether learners must follow a predefined sequence or have the freedom to navigate the course module as they choose.
 
     - **Sequential Navigation (default):** In this method, users must complete tasks in a predefined order. They are not able to skip over any mandatory steps and must follow the sequence until all elements are completed. This ensures that the user follows a structured flow.
     - **Free:** Here, users have the flexibility to move through tasks in any order. They can skip over mandatory steps or return to them later as needed, providing a more flexible approach to completing the process.
@@ -296,7 +296,7 @@ The Content Designer Module Settings allow administrators and instructional desi
 ![general-activity-setting](https://github.com/user-attachments/assets/59ef14a3-757e-401c-a859-c6fbe529b02a)
 
 # Elements setting
-Element settings in Content Designer are used to control the appearance, behavior, and structure of specific content elements within a course. These settings allow for the customization of individual elements like headings, paragraphs, video, chapter, and more, ensuring that each element fits the course's design and instructional needs.
+Element settings in Content Designer are used to control the appearance, behavior, and structure of specific content elements within a course module. These settings allow for the customization of individual elements like headings, paragraphs, video, chapter, and more, ensuring that each element fits the course's module design and instructional needs.
 
 ## Chapter
 A Chapter in Content Designer is a primary organizational unit for structuring learning content. It groups related elements, such as headings, paragraphs, videos, and interactive components, into a cohesive section that learners can navigate through. Chapters help break down complex content into manageable, focused segments, making the learning experience more structured and easier to follow.
@@ -304,18 +304,18 @@ A Chapter in Content Designer is a primary organizational unit for structuring l
 1. **Visibility**
 
     This setting determines whether a specific element (e.g., a task, field, or section) is visible to users.
-    - ***Visible:*** The element is shown to users by default and is accessible during their interaction.
-    - ***Hidden:*** The element is not displayed to users.
+        - ***Visible:*** The element is shown to users by default and is accessible during their interaction.
+        - ***Hidden:*** The element is not displayed to users.
 
 2. **Display title**
-    
+
     The Display Title setting allows you to control whether the chapter's title is shown to learners or not.
 
 3. **Completion mode**
 
     The Completion Mode setting defines how chapters are marked as completed by learners.
-    - ***Manual mode:*** The students must click a "Mark as Complete" button to indicate they've finished the chapter.
-    - ***Automatic mode:*** The chapters are automatically marked as complete when the student scrolls past them, and as soon as the next chapter becomes visible, the previous one is marked as complete.
+        - ***Manual mode:*** The students must click a "Mark as Complete" button to indicate they've finished the chapter.
+        - ***Automatic mode:*** The chapters are automatically marked as complete when the student scrolls past them, and as soon as the next chapter becomes visible, the previous one is marked as complete.
 
 ![chapter](https://github.com/user-attachments/assets/fae4e950-371d-42c6-bec9-50beb17b5ad8)
 
@@ -325,79 +325,79 @@ H5P allows the creation of rich, interactive content such as quizzes, games, vid
 1. **Mandatory**
 
     The Mandatory setting allows you to specify whether completing an element is required to unlock the next one in the sequence. This helps in controlling the flow of content and guiding learners through the material in a structured manner.
-    - **Yes:** the user must finish the current element before they can move on to the next.
-    - **No:** the next element is available regardless of whether the current one is completed.
+        - **Yes:** the user must finish the current element before they can move on to the next.
+        - **No:** the next element is available regardless of whether the current one is completed.
     This setting is useful for creating a sequential flow, guiding users through the content step-by-step.
 
 2. **Save state**
 
     The Save State feature automatically saves the user's progress, allowing them to return later and pick up right where they left off.
 
-3. **Save state frequency** 
+3. **Save state frequency**
 
     The Save State Frequency setting determines how often the user's progress is saved, measured in seconds. This ensures that the user's current state is updated regularly for a seamless return experience.
 
     ![h5p](https://github.com/user-attachments/assets/64eb9f3d-2297-4ce2-a6f1-a71532f92f10)
 
 ## Heading
-A Heading in Content Designer refers to a textual element used to introduce or organize sections of content within a chapter or activity. Headings help structure the content and provide learners with clear visual cues that guide them through the course material.
+A Heading in Content Designer refers to a textual element used to introduce or organize sections of content within a chapter or activity. Headings help structure the content and provide learners with clear visual cues that guide them through the course module material.
 
 1. **Heading**
 
     The Heading option allows you to choose between two heading types to structure your content effectively.
-    - **Main Heading (H2):** It is a larger, prominent heading ideal for main sections or titles.
-    - **Sub Heading (H3):** It is slightly smaller and suited for subsections or supporting information.
+        - **Main Heading (H2):** It is a larger, prominent heading ideal for main sections or titles.
+        - **Sub Heading (H3):** It is slightly smaller and suited for subsections or supporting information.
 
 2. **Target**
 
     The Target setting determines how a link attached to a heading will open when clicked.
-    - **Same Window:** Opens the link in the current browser tab, replacing the existing page.
-    - **New Window:** Opens the link in a new browser tab, allowing users to view the link without leaving the current page.
+        - **Same Window:** Opens the link in the current browser tab, replacing the existing page.
+        - **New Window:** Opens the link in a new browser tab, allowing users to view the link without leaving the current page.
 
 3. **Horizontal Alignment**
 
     The Horizontal Alignment setting allows you to position text horizontally within an element.
-    - **Left:** Aligns the text to the left side.
-    - **Center:** Centers the text within the element.
-    - **Right:** Aligns the text to the right side.
+        - **Left:** Aligns the text to the left side.
+        - **Center:** Centers the text within the element.
+        - **Right:** Aligns the text to the right side.
 
 4. **Vertical Alignment**
 
     The Vertical Alignment setting allows you to position text vertically within an element.
-    - **Top:** Aligns the text to the top of the element.
-    - **Middle:** Centers the text vertically within the element.
-    - **Bottom:** Aligns the text to the bottom of the element.
+        - **Top:** Aligns the text to the top of the element.
+        - **Middle:** Centers the text vertically within the element.
+        - **Bottom:** Aligns the text to the bottom of the element.
 
 ![heading](https://github.com/user-attachments/assets/905ba9b3-4abd-42c1-8e0b-cda405bcbec6)
 
 ## Paragraph
-A Paragraph in Content Designer is a content element used to present blocks of text within a chapter or activity. The paragraph element allows instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course.
+A Paragraph in Content Designer is a content element used to present blocks of text within a chapter or activity. It enables instructional designers to provide detailed explanations, descriptions, or narratives that align with and support the course module's learning objectives.
 
 1. **Horizontal Alignment**
 
     The Horizontal Alignment setting allows you to position text horizontally within an element.
-    - **Left:** Aligns the text to the left side.
-    - **Center:** Centers the text within the element.
-    - **Right:** Aligns the text to the right side.
+        - **Left:** Aligns the text to the left side.
+        - **Center:** Centers the text within the element.
+        - **Right:** Aligns the text to the right side.
 
 2. **Vertical Alignment**
 
     The Vertical Alignment setting allows you to position text vertically within an element.
-    - **Top:** Aligns the text to the top of the element.
-    - **Middle:** Centers the text vertically within the element.
-    - **Bottom:** Aligns the text to the bottom of the element.
+        - **Top:** Aligns the text to the top of the element.
+        - **Middle:** Centers the text vertically within the element.
+        - **Bottom:** Aligns the text to the bottom of the element.
 
 ![paragraph](https://github.com/user-attachments/assets/a2def453-2345-4d25-94d8-ddacd1d99bed)
 
 ## Question
-A Question in Content Designer refers to an interactive element used to assess learner understanding and engagement with the course content. Questions can be included at various points throughout a course to reinforce key concepts, check comprehension, or provide learners with opportunities to apply what they have learned.
+A Question in Content Designer refers to an interactive element used to assess learner understanding and engagement with the course module content. Questions can be included at various points throughout a course module to reinforce key concepts, check comprehension, or provide learners with opportunities to apply what they have learned.
 
 1. **Category**
 
     Questions are organized into categories to help manage and structure content effectively. By default, each course has one category named "Default". You can view a hierarchy of subcategories nested within parent categories for better organization. Use the "Select a category" drop-down menu to choose a category from the Moodle system, a Moodle category, or a specific Moodle course.
 
 2. **Question**
-    
+
     Choose a question from the list of available questions within the selected category.
 
 3. **Version**
@@ -410,24 +410,24 @@ A Question in Content Designer refers to an interactive element used to assess l
 
     It determines how questions are presented, answered, and how the system handles responses.
     Refer to the Moodle documentation on <a href="https://docs.moodle.org/405/en/Question_behaviours#How_questions_behave">Question Behaviours.</a>
-    - **Adaptive mode**
-    - **Adaptive mode (no penalties)**
-    - **Deferred feedback**
-    - **Deferred feedback with CBM**
-    - **Immediate feedback**
-    - **Immediate feedback with CBM**
-    - **Interactive with multiple tries**
+        - **Adaptive mode**
+        - **Adaptive mode (no penalties)**
+        - **Deferred feedback**
+        - **Deferred feedback with CBM**
+        - **Immediate feedback**
+        - **Immediate feedback with CBM**
+        - **Interactive with multiple tries**
 
 5. **Mandatory**
 
     The Mandatory setting allows you to specify whether completing an element is required to unlock the next one in the sequence. This helps in controlling the flow of content and guiding learners through the material in a structured manner.
-    - **Yes:** the user must finish the current element before they can move on to the next.
-    - **No:** the next element is available regardless of whether the current one is completed.
+        - **Yes:** the user must finish the current element before they can move on to the next.
+        - **No:** the next element is available regardless of whether the current one is completed.
 
 ![question](https://github.com/user-attachments/assets/87957fdf-183d-4c9b-adc9-424b91cbdfeb)
 
 ## Poll
-A Poll in Content Designer is an interactive element that allows learners or course participants to provide feedback or share their opinions on a specific question or topic. Polls are commonly used to gather data from learners, engage them in discussions, or get an understanding of their preferences and views on particular aspects of the course.
+A Poll in Content Designer is an interactive element that allows learners or course participants to provide feedback or share their opinions on a specific question or topic. Polls are commonly used to gather data from learners, engage them in discussions, or get an understanding of their preferences and views on particular aspects of the course module.
 
 1. **Question**
 
@@ -451,10 +451,10 @@ A Poll in Content Designer is an interactive element that allows learners or cou
 
 5. **Update Rating**
 
-    This option allows you to determine if the poll results or responses should affect any ratings or feedback within the course. You can configure whether responses are used to update the learner's progress or score.
+    This option allows you to determine if the poll results or responses should affect any ratings or feedback within the course module. You can configure whether responses are used to update the learner's progress or score.
 
-    - **Enabled:** Poll results or responses will be used to update ratings or feedback within the course.
-    - **Disabled:** Poll results will not affect any ratings or course feedback.
+    - **Enabled:** Poll results or responses will be used to update ratings or feedback within the course module.
+    - **Disabled:** Poll results will not affect any ratings or course module feedback.
 
 6. **After submission message**
 
@@ -475,7 +475,7 @@ Use the rich text editor to create and format content with a variety of styling 
 ![rich-text](https://github.com/user-attachments/assets/dec1b328-6e9a-4c92-acf6-b0c1b609d0c8)
 
 ## Video Time
-The Videotime element in Content Designer allows instructional designers to integrate video-based activities into the course structure. These settings provide flexibility in how video content is presented and interacted with by learners.
+The Videotime element in Content Designer allows instructional designers to integrate video-based activities into the course module structure. These settings provide flexibility in how video content is presented and interacted with by learners.
 
 1. **Course**
 
@@ -495,12 +495,12 @@ The Videotime element in Content Designer allows instructional designers to inte
 
     This setting determines whether the Videotime activity is required for learners to complete before proceeding to the next activity.
     - **Yes:** The learner must watch the video in full before moving on to the next section or module in the course.
-    - **No:** The learner can skip the video and continue with the course without watching it.
+    - **No:** The learner can skip the video and continue with the course module without watching it.
 
 ![video-time](https://github.com/user-attachments/assets/edfc48a9-9120-4752-b3a4-11360612bb5e)
 
 ## Table of contents
-A Table of Contents (ToC) in Content Designer is a navigational element that provides an overview of the structure of a course or chapter. It lists all the sections, chapters, and key content elements within the course, allowing learners to quickly locate and navigate to specific parts of the material.
+A Table of Contents (ToC) in Content Designer is a navigational element that provides an overview of the structure of a course module or chapter. It lists all the sections, chapters, and key content elements within the course, allowing learners to quickly locate and navigate to specific parts of the material.
 
 1. **Intro text**
 
@@ -541,11 +541,11 @@ This setting helps users navigate the content efficiently based on their current
 ![sticky-toc-element](https://github.com/user-attachments/assets/ad05655e-78cc-4027-8779-870e6f0c4213)
 
 ## Outro
-The Outro in Content Designer is the final element or section within a chapter or activity that provides closure to the content. The outro serves as a conclusion and helps learners reflect on what they have learned while guiding them to the next phase of the course.
+The Outro in Content Designer is the final element or section within a chapter or activity that provides closure to the content. The outro serves as a conclusion and helps learners reflect on what they have learned while guiding them to the next phase of the course module.
 
 1. **Image**
 
-    Upload an image to display in the Outro section. This image will appear at the end of the content, adding a visual element that complements the closing message or theme, and helps reinforce the course's overall impact.
+    Upload an image to display in the Outro section. This image will appear at the end of the content, adding a visual element that complements the closing message or theme, and helps reinforce the course's module overall impact.
 
 2. **Content**
 
