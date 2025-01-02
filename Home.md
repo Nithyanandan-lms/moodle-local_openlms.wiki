@@ -52,7 +52,7 @@ Different elements help organize and improve your content. Headings structure te
 
 **Navigation:**
 
-The outro element concludes the content by displaying images or messages to students. A table of contents shows all chapters, helping students track progress and resume easily. Navigation controls can block access to future content until mandatory sections are completed. Chapter completion can be manual or automatic, based on the activities finished.
+The outro element concludes the content by displaying images or messages to students. A table of contents shows all chapters, helping students track progress and resume easily. Navigation controls can block access to future content until mandatory sections are completed. Chapter completion can be manual or automatic, based on the material finished.
 
 
 # Content Editor
