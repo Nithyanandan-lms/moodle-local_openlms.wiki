@@ -73,8 +73,8 @@ To access the content editor page, go to the activity page and click the "Conten
     Key features include:
 
     - **Add (Circle Plus Icon)** Create new elements such as chapters, headings, paragraphs, rich text, video time, or interactive H5P content **by clicking the light grey circle with the plus icon**.
-    - **Edit:** Modify existing elements to update or improve content as needed.
-    - **Edit Title:** Change the title of the content element or section to align with updates or improvements.
+    - **Edit:** To modify existing elements to update or improve content as needed.
+    - **Edit Title:** To modify the title of the content element and reflect the changes, click on the pencil icon to edit it inline.
     - **Delete:** Remove elements that are no longer required or relevant to the course module.
     - **Reorder:** Change the sequence of elements to adjust the flow of content within the activity.
     - **Visibility:** Control the visibility of elements, allowing you to hide or show content based on requirements or stages of the course module.
@@ -452,7 +452,8 @@ A Poll in Content Designer is an interactive element that allows learners or cou
 
 3. **Number of Selectable Options**
 
-    Specify how many options students are allowed to select from the available choices in the poll. You can configure this to allow either single or multiple selections, depending on the nature of the poll and the desired level of engagement. This setting helps control whether students can choose just one option or multiple options based on the poll's purpose.
+    This setting allows you to control how many options students can choose in a poll. Setting it to "0" means unlimited choices (students can select all options).
+    If set to a number between 1 and n, students can only select up to that specific number of options.
 
 4. **Results**
 
