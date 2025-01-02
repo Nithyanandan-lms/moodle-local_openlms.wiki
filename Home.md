@@ -61,7 +61,11 @@ It is the workspace where instructional designers create, organize, and customiz
 To access the content editor page, go to the activity page and click the "Content Editor" link in the secondary navigation. The Editor page will then appear.<br>
     - "*`Course > Content Designer Activity > Content Editor`*"
 
-1. **Element Management:** Add, edit, reorder, and delete elements such as chapters, headings, paragraphs, images, videos, and interactive H5P content.
+1. **Insert Element Popup:** To add elements on the edit page, click the Add (Plus icon). This will open the Insert Element Popup, where selecting an element will display its settings and add it to the edit page.
+
+![content-element-popup](https://github.com/user-attachments/assets/16e04e76-6884-4375-aa2f-71d343002750)
+
+2. **Element Management:** Add, edit, reorder, and delete elements such as chapters, headings, paragraphs, images, videos, and interactive H5P content.
     Key features include:
 
     - **Add (Circle Plus Icon)** Create new elements such as chapters, headings, paragraphs, rich text, video time, or interactive H5P content **by clicking the light grey circle with the plus icon**.
