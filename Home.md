@@ -209,7 +209,7 @@ H5P allows the creation of rich, interactive content such as quizzes, games, vid
 
     The Save State Frequency setting determines how often the user's progress is saved, measured in seconds. This ensures that the user's current state is updated regularly for a seamless return experience.
 
-    ![h5p](https://github.com/user-attachments/assets/64eb9f3d-2297-4ce2-a6f1-a71532f92f10)
+![h5p-global-setting](https://github.com/user-attachments/assets/f0f23534-7a88-419a-af26-96477115f59c)
 
 ## Paragraph
 Click on the **Paragraph** element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course module.
