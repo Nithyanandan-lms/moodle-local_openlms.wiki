@@ -507,7 +507,7 @@ The Videotime element in Content Designer allows instructional designers to inte
 
     - **When the user is not enrolled in the selected course that has the VideoTime activity, only a message will be displayed without the "Enrol me" button informing the user to enroll in the course. If self-enrollment is enabled, the "Enrol me" button will be available, allowing the user to enroll directly.**
 
-![videotime-enrol-option](https://github.com/user-attachments/assets/146e9f55-a1dc-4b33-b32c-8e03acda90f2)
+![videotime-enrol-option](https://github.com/user-attachments/assets/762b797d-0c9d-41b6-b35a-3901ff999fee)
 
 2. **Videotime Modules**
 
