@@ -383,6 +383,7 @@ The Videotime element in Content Designer allows instructional designers to inte
 A Table of Contents (ToC) in Content Designer is a navigational element that provides an overview of the structure of a course or chapter. It lists all the sections, chapters, and key content elements within the course, allowing learners to quickly locate and navigate to specific parts of the material.
 
 1. **Intro text:** The introduction text provides an overview of the Table of Contents, helping users understand what the activity includes. It offers a brief explanation of the chapters or sections covered and serves as a guide for navigation.
+
 2. **Call to action:** This feature adds a dynamic button that adapts based on the user's progress in the activity:
     - **Start Now:** Directs users to the first chapter if no chapters have been completed.
     - **Resume:** Appears when some chapters are completed, guiding users to the next incomplete chapter.
