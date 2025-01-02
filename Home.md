@@ -480,17 +480,18 @@ A Poll in Content Designer is an interactive element that allows learners or cou
 
 ![poll-view](https://github.com/user-attachments/assets/bad6dcb7-c1f0-48d6-ba08-486614359ce7)
 
-**Poll Report:**
+## Poll Report
+
 The Poll Report provides a summary of how users answered each question in a poll. It includes statistics such as poll options, the number of responses and the users who selected each option. You can view the poll reports by clicking the calendar icon of the Poll element on the Content Editor page.
 
-![poll-report](https://github.com/user-attachments/assets/fb52d7bf-0b81-499b-9d71-63a4879cf500)
-
 ## Rich Text
+
 Use the rich text editor to create and format content with a variety of styling options, including text formatting, lists, links, and media. The editor also supports file uploads, allowing you to add images, videos, and other media to enrich your content.
 
 ![rich-text](https://github.com/user-attachments/assets/dec1b328-6e9a-4c92-acf6-b0c1b609d0c8)
 
 ## Video Time
+
 The Videotime element in Content Designer allows instructional designers to integrate video-based activities into the course module structure. These settings provide flexibility in how video content is presented and interacted with by learners.
 
 ![video-time](https://github.com/user-attachments/assets/edfc48a9-9120-4752-b3a4-11360612bb5e)
