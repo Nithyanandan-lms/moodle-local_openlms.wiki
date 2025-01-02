@@ -245,7 +245,7 @@ A Chapter in Content Designer is a primary organizational unit for structuring l
     - ***Manual mode:*** The students must click a "Mark as Complete" button to indicate they've finished the chapter.
     - ***Automatic mode:*** The chapters are automatically marked as complete when the student scrolls past them, and as soon as the next chapter becomes visible, the previous one is marked as complete.
 
-![chapter-element-setting](https://github.com/user-attachments/assets/4ec81c16-9f13-4e65-9584-f0e5b5d30de6)
+![chapter](https://github.com/user-attachments/assets/fae4e950-371d-42c6-bec9-50beb17b5ad8)
 
 ## Interactive content (H5P)
 H5P allows the creation of rich, interactive content such as quizzes, games, videos, presentations, and interactive learning objects. These elements are highly customizable and designed to enhance learner interaction and improve content engagement.
@@ -259,7 +259,7 @@ This setting is useful for creating a sequential flow, guiding users through the
 
 3. **Save state frequency:** The Save State Frequency setting determines how often the user's progress is saved, measured in seconds. This ensures that the user's current state is updated regularly for a seamless return experience.
 
-![h5p-element-setting](https://github.com/user-attachments/assets/7ca7c50c-0614-4ced-998c-eaefd1783144)
+![h5p](https://github.com/user-attachments/assets/64eb9f3d-2297-4ce2-a6f1-a71532f92f10)
 
 ## Heading
 A Heading in Content Designer refers to a textual element used to introduce or organize sections of content within a chapter or activity. Headings help structure the content and provide learners with clear visual cues that guide them through the course material.
@@ -282,7 +282,7 @@ A Heading in Content Designer refers to a textual element used to introduce or o
     - **Middle:** Centers the text vertically within the element.
     - **Bottom:** Aligns the text to the bottom of the element.
 
-![heading-element-setting](https://github.com/user-attachments/assets/934f7023-f767-40b6-8a51-f79b689277b6)
+![heading](https://github.com/user-attachments/assets/905ba9b3-4abd-42c1-8e0b-cda405bcbec6)
 
 ## Paragraph
 A Paragraph in Content Designer is a content element used to present blocks of text within a chapter or activity. The paragraph element allows instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course.
@@ -297,7 +297,7 @@ A Paragraph in Content Designer is a content element used to present blocks of t
     - **Middle:** Centers the text vertically within the element.
     - **Bottom:** Aligns the text to the bottom of the element.
 
-![paragraph-element-setting](https://github.com/user-attachments/assets/b65af8c8-aa47-4c22-aa46-10803edcbe6f)
+![paragraph](https://github.com/user-attachments/assets/a2def453-2345-4d25-94d8-ddacd1d99bed)
 
 ## Question
 A Question in Content Designer refers to an interactive element used to assess learner understanding and engagement with the course content. Questions can be included at various points throughout a course to reinforce key concepts, check comprehension, or provide learners with opportunities to apply what they have learned.
@@ -324,7 +324,7 @@ Refer to the Moodle documentation on <a href="https://docs.moodle.org/405/en/Que
     - **Yes:** the user must finish the current element before they can move on to the next.
     - **No:** the next element is available regardless of whether the current one is completed.
 
-![question-element-setting](https://github.com/user-attachments/assets/9de48c19-a60e-446c-a8b7-31d43957f0e6)
+![question](https://github.com/user-attachments/assets/87957fdf-183d-4c9b-adc9-424b91cbdfeb)
 
 ## Poll
 A Poll in Content Designer is an interactive element that allows learners or course participants to provide feedback or share their opinions on a specific question or topic. Polls are commonly used to gather data from learners, engage them in discussions, or get an understanding of their preferences and views on particular aspects of the course.
@@ -353,12 +353,12 @@ A Poll in Content Designer is an interactive element that allows learners or cou
     - **Yes:** The user must complete the poll before moving on to the next activity or chapter.
     - **No:** The user can skip the poll and continue to the next activity without completing it.
 
-![poll-element-setting](https://github.com/user-attachments/assets/e98b0e27-43c3-4686-9cd8-e14154bf004f)
+![poll](https://github.com/user-attachments/assets/68a2ca22-d4ee-4d76-869d-56eaa79f7e26)
 
 ## Rich Text
 Use the rich text editor to create and format content with a variety of styling options, including text formatting, lists, links, and media. The editor also supports file uploads, allowing you to add images, videos, and other media to enrich your content.
 
-![rich-text-element-setting](https://github.com/user-attachments/assets/ab655339-8291-44aa-96e0-40fbad9777bc)
+![rich-text](https://github.com/user-attachments/assets/dec1b328-6e9a-4c92-acf6-b0c1b609d0c8)
 
 ## Video Time
 The Videotime element in Content Designer allows instructional designers to integrate video-based activities into the course structure. These settings provide flexibility in how video content is presented and interacted with by learners.
@@ -377,7 +377,7 @@ The Videotime element in Content Designer allows instructional designers to inte
     - **Yes:** The learner must watch the video in full before moving on to the next section or module in the course.
     - **No:** The learner can skip the video and continue with the course without watching it.
 
-![video-time-element-setting](https://github.com/user-attachments/assets/99cd8091-d2d0-44b7-b62a-2d7243ed4dc9)
+![video-time](https://github.com/user-attachments/assets/edfc48a9-9120-4752-b3a4-11360612bb5e)
 
 ## Table of contents
 A Table of Contents (ToC) in Content Designer is a navigational element that provides an overview of the structure of a course or chapter. It lists all the sections, chapters, and key content elements within the course, allowing learners to quickly locate and navigate to specific parts of the material.
@@ -406,7 +406,7 @@ This setting helps users navigate the content efficiently based on their current
     - **Hidden:** The activity title is never shown in the sticky state, minimizing distractions.
     - **Hidden on Mobile:** The activity title is hidden in the sticky state only on mobile devices but remains visible on larger screens for better navigation.
 
-![toc-element-setting](https://github.com/user-attachments/assets/909c1da2-bcc1-4e68-a25a-abc2d039c3d1)
+![toc](https://github.com/user-attachments/assets/a841c184-a030-425f-a7a6-83f2696564bd)
 
 ![sticky-toc-element](https://github.com/user-attachments/assets/ad05655e-78cc-4027-8779-870e6f0c4213)
 
@@ -431,7 +431,7 @@ The Outro in Content Designer is the final element or section within a chapter o
     - **Back to Course:** Displays a button that redirects to the course overview page.
     - **Back to Section:** Displays a button that links back to the current activity's section within the course.
 
-![outro-element-setting](https://github.com/user-attachments/assets/15ee7847-474e-42c1-9040-566ead1be092)
+![outro](https://github.com/user-attachments/assets/f91a4802-769a-41c7-9f16-f2f4b49fa528)
 
 ## Content designer view page
 
