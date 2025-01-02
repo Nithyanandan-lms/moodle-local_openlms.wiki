@@ -208,6 +208,7 @@ H5P allows the creation of rich, interactive content such as quizzes, games, vid
 
     The Save State Frequency setting determines how often the user's progress is saved, measured in seconds. This ensures that the user's current state is updated regularly for a seamless return experience.
 
+![h5p-global-setting](https://github.com/user-attachments/assets/e8bdc627-bec3-4ef4-8e60-1eda5b1b1d0b)
 
 ## Paragraph
 Click on the **Paragraph** element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course module.
@@ -312,7 +313,7 @@ The Content Designer Module Settings allow administrators and instructional desi
     - **Completed when user finish the content:** The activity is marked complete when the user goes through and finishes all the provided content.
     - **Complete Mandatory Elements:** Users must complete all elements marked as mandatory to satisfy this condition.
 
-![general-activity-setting](https://github.com/user-attachments/assets/59ef14a3-757e-401c-a859-c6fbe529b02a)
+![activity-completion-condition](https://github.com/user-attachments/assets/f1e7a21a-6e28-4ef4-b51c-c1d673503c22)
 
 # Elements setting
 Element settings in Content Designer are used to control the appearance, behavior, and structure of specific content elements within a course module. These settings allow for the customization of individual elements like headings, paragraphs, video, chapter, and more, ensuring that each element fits the course's module design and instructional needs.
