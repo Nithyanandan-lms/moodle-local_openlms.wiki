@@ -1,10 +1,10 @@
 # About Content Designer
 
-## Content Designer (Free version):
+## Content Designer - Free version:
 
 Content Designer is a specialized activity plugin for Moodle designed to enhance instructional design and support collaborative content creation. It organizes content into chapters, each containing customizable elements such as headings, paragraphs, and rich text. These elements can be tailored with options for appearance, animations, and responsiveness, enabling the creation of dynamic and engaging content. To ensure consistency, Content Designer supports global styling, allowing elements to be aligned with organizational branding guidelines for a cohesive and professional look that reflects the organization’s identity.
 
-## Content Designer (Paid version):
+## Content Designer Pro - Paid version:
 
 Content Designer Pro expands on the basic version by offering additional elements and advanced features. It includes a variety of content types like polls for feedback, Questions, and Video Time activities to integrate videos directly into the chapters. The Pro version enhances navigation by adding elements such as a table of contents for easy tracking, along with customizable chapter completion modes, where students can manually or automatically mark chapters as completed. These features provide more flexibility and interactivity, improving both the design and the learner experience.
 
