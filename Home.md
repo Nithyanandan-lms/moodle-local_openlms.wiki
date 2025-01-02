@@ -72,7 +72,7 @@ To access the content editor page, go to the activity page and click the "Conten
     - **Duplicate:** Copy elements to easily reuse or create similar content across different sections.
     - **Report (Poll):** Generate detailed reports for polls to analyze responses, participation, and trends.
 
-![content-designer-element-editor](https://github.com/user-attachments/assets/3667322a-8011-4cb0-ab04-94f0d914e40a)
+![content-element-editor](https://github.com/user-attachments/assets/76875864-5291-4399-8f72-801082656d26)
 
 # Global Configuration Options
 
