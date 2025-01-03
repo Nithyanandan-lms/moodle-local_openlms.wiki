@@ -321,8 +321,6 @@ Element settings in Content Designer are used to control the appearance, behavio
 **Content Designer Progress Bar:**
 The Content Designer Progress Bar is a visual indicator that helps learners track their progress within an activity. With a sticky position feature, the progress bar remains visible as learners scroll through the content, providing real-time updates on completed and pending tasks.
 
-***Note:*** The activity progress bar is a unique indicator that tracks progress specifically for content designer activities. It features its own progress display and remains in a sticky position for easy access.
-
 ![activity-progress-bar](https://github.com/user-attachments/assets/a41326c0-587f-4c7e-a821-f69655600be1)
 
 ## Chapter
@@ -575,10 +573,8 @@ This setting helps users navigate the content efficiently based on their current
 
 **TOC Progress bar:**
 
-The progress bar visually tracks students' advancement through the course. It updates dynamically as they complete activities or chapters, giving both students and instructors a clear view of their progress.
-Notably, the progress bar is visible only when the table of contents (TOC) is in the sticky position, ensuring a streamlined and distraction-free layout.
+The TOC progress bar visually tracks the student’s progress through the course, updating as they complete chapters and activities. It remains visible in the sticky position, even when the table of contents (TOC) block is hidden during page scrolling, ensuring it remains easily accessible for students to monitor their progress without distractions.is in its sticky position, ensuring it remains easily accessible.
 
-***Note:*** The TOC progress bar is used to track progress within the table of contents. It is different from the activity progress bar, focusing solely on the chapters and also stays in a sticky position for better visibility.
 
 ## Outro
 The Outro in Content Designer is the final element or section within a chapter or activity that provides closure to the content. The outro serves as a conclusion and helps learners reflect on what they have learned while guiding them to the next phase of the course module.
