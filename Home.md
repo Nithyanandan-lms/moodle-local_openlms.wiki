@@ -181,12 +181,12 @@ The Element General Settings in Content Designer allow you to control the defaul
 The Global Elements Settings allow you to define the default behavior and appearance of various content elements across all chapters and activities, ensuring consistency and alignment with your organization's design standards. These settings control the layout, styling, and functionality of each element type, and can be customized globally for a unified learning experience.
 
 ## Chapter
-Click on the **Chapter** element settings to view and customize its specific options, allowing you to create and organize the chapter within your course module design.
+Click on the <a href="https://github.com/bdecentgmbh/moodle-mod_contentdesigner/wiki#chapter-1">**Chapter**</a> element settings to view and customize its specific options, allowing you to create and organize the chapter within your course module design.
 
 ![chapter-global-setting](https://github.com/user-attachments/assets/06a895e6-ada8-424c-a012-87bd5c0f7549)
 
 ## Heading
-Click on the **Paragraph** element settings to view and customize its specific options, allowing you to adjust the textual element used to introduce or organize sections of content within a chapter or activity.
+Click on the <a href="https://github.com/bdecentgmbh/moodle-mod_contentdesigner/wiki#heading-1">**Heading**</a> element settings to view and customize its specific options, allowing you to adjust the textual element used to introduce or organize sections of content within a chapter or activity.
 
 ![heading-global-setting](https://github.com/user-attachments/assets/0c0b9741-8c9f-4aa9-b37e-1e9d49a6bc49)
 
@@ -211,17 +211,17 @@ H5P allows the creation of rich, interactive content such as quizzes, games, vid
 ![h5p-global-setting](https://github.com/user-attachments/assets/e8bdc627-bec3-4ef4-8e60-1eda5b1b1d0b)
 
 ## Paragraph
-Click on the **Paragraph** element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course module.
+Click on the <a href="https://github.com/bdecentgmbh/moodle-mod_contentdesigner/wiki#paragraph-1">**Paragraph**</a> element settings to view and customize its specific options, allowing instructional designers to add detailed explanations, descriptions, or narratives that support the learning objectives of the course module.
 
 ![paragraph-global-setting](https://github.com/user-attachments/assets/63b61811-a1ca-43df-a5a7-38d2f9a63ad6)
 
 ## Outro
-Click on the **Outro** element settings to view and customize its specific options, allowing you to create the final element or section within a chapter or activity that provides closure to the content.
+Click on the <a href="https://github.com/bdecentgmbh/moodle-mod_contentdesigner/wiki#outro-1">**Outro**</a> element settings to view and customize its specific options, allowing you to create the final element or section within a chapter or activity that provides closure to the content.
 
 ![outro-global-setting](https://github.com/user-attachments/assets/66483a06-1831-4aba-bbfe-54a16ecd0394)
 
 ## Question (Pro)
-A Question in Content Designer refers to an interactive element used to assess learner understanding and engagement with the course module content. Questions can be included at various points throughout a course module to reinforce key concepts, check comprehension, or provide learners with opportunities to apply what they have learned.
+A **Question** in Content Designer refers to an interactive element used to assess learner understanding and engagement with the course module content. Questions can be included at various points throughout a course module to reinforce key concepts, check comprehension, or provide learners with opportunities to apply what they have learned.
 
 1. **How the question behaves**
 
@@ -290,7 +290,7 @@ A Question in Content Designer refers to an interactive element used to assess l
 ![question-global-setting](https://github.com/user-attachments/assets/48d60287-1bc6-45f7-9939-c55ccb98f6dd)
 
 ## Table of contents (Pro)
-Click on the **Table of Contents (TOC)** element settings to view and customize its specific options, an element that provides an overview of the structure of a course module or chapter.
+Click on the <a href="https://github.com/bdecentgmbh/moodle-mod_contentdesigner/wiki#table-of-contents">**Table of Contents (TOC)**</a> element settings to view and customize its specific options, an element that provides an overview of the structure of a course module or chapter.
 
 ![TOC-global-setting](https://github.com/user-attachments/assets/1ba2acd8-698f-49c8-bbb0-6ad607db9d14)
 
@@ -319,7 +319,7 @@ The Content Designer Module Settings allow administrators and instructional desi
 Element settings in Content Designer are used to control the appearance, behavior, and structure of specific content elements within a course module. These settings allow for the customization of individual elements like headings, paragraphs, videos, chapters, and more, ensuring that each element fits the course's module design and instructional needs.
 
 **Content Designer Progress Bar:**
-The Content Designer Progress Bar is a visual indicator that helps learners track their progress within an activity. With a sticky position feature, the progress bar remains visible as learners scroll through the content, providing real-time updates on completed and pending tasks.
+The Content Designer Progress Bar is a visual indicator that helps learners track their chapter progress within an activity. With a sticky position feature, the progress bar remains visible as learners scroll through the content, providing real-time updates on completed and pending tasks.
 
 ![activity-progress-bar](https://github.com/user-attachments/assets/a41326c0-587f-4c7e-a821-f69655600be1)
 
@@ -573,7 +573,7 @@ This setting helps users navigate the content efficiently based on their current
 
 **TOC Progress bar:**
 
-The TOC progress bar visually tracks the student’s progress through the course, updating as they complete chapters and activities. It remains visible in the sticky position, even when the table of contents (TOC) block is hidden during page scrolling, ensuring it remains easily accessible for students to monitor their progress without distractions.is in its sticky position, ensuring it remains easily accessible.
+The TOC progress bar visually tracks the student’s chapter progress through the course, updating as they complete chapters. It remains visible in the sticky position, even when the table of contents (TOC) block is hidden during page scrolling, ensuring it remains easily accessible for students to monitor their progress without distractions.is in its sticky position, ensuring it remains easily accessible.
 
 
 ## Outro
