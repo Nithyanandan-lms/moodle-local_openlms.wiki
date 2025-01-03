@@ -316,7 +316,14 @@ The Content Designer Module Settings allow administrators and instructional desi
 ![activity-completion-condition](https://github.com/user-attachments/assets/f1e7a21a-6e28-4ef4-b51c-c1d673503c22)
 
 # Elements setting
-Element settings in Content Designer are used to control the appearance, behavior, and structure of specific content elements within a course module. These settings allow for the customization of individual elements like headings, paragraphs, video, chapter, and more, ensuring that each element fits the course's module design and instructional needs.
+Element settings in Content Designer are used to control the appearance, behavior, and structure of specific content elements within a course module. These settings allow for the customization of individual elements like headings, paragraphs, videos, chapters, and more, ensuring that each element fits the course's module design and instructional needs.
+
+**Content Designer Progress Bar:**
+The Content Designer Progress Bar is a visual indicator that helps learners track their progress within an activity. With a sticky position feature, the progress bar remains visible as learners scroll through the content, providing real-time updates on completed and pending tasks.
+
+***Note:*** The activity progress bar is a unique indicator that tracks progress specifically for content designer activities. It features its own progress display and remains in a sticky position for easy access.
+
+![activity-progress-bar](https://github.com/user-attachments/assets/a41326c0-587f-4c7e-a821-f69655600be1)
 
 ## Chapter
 A Chapter in Content Designer is a primary organizational unit for structuring learning content. It groups related elements, such as headings, paragraphs, videos, and interactive components, into a cohesive section that learners can navigate through. Chapters help break down complex content into manageable, focused segments, making the learning experience more structured and easier to follow.
@@ -566,9 +573,12 @@ This setting helps users navigate the content efficiently based on their current
 
 ![sticky-TOC-element](https://github.com/user-attachments/assets/ae168392-0686-477f-acfe-e51045f3dedc)
 
-**TOC Progress bar**
+**TOC Progress bar:**
 
 The progress bar visually tracks students' advancement through the course. It updates dynamically as they complete activities or chapters, giving both students and instructors a clear view of their progress.
+Notably, the progress bar is visible only when the table of contents (TOC) is in the sticky position, ensuring a streamlined and distraction-free layout.
+
+***Note:*** The TOC progress bar is used to track progress within the table of contents. It is different from the activity progress bar, focusing solely on the chapters and also stays in a sticky position for better visibility.
 
 ## Outro
 The Outro in Content Designer is the final element or section within a chapter or activity that provides closure to the content. The outro serves as a conclusion and helps learners reflect on what they have learned while guiding them to the next phase of the course module.
