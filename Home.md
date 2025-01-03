@@ -539,6 +539,10 @@ A Table of Contents (TOC) in Content Designer is a navigational element that pro
 
 This setting helps users navigate the content efficiently based on their current progress.
 
+![TOC-view](https://github.com/user-attachments/assets/ca88c247-be2d-4d17-8bfa-5a4039c3625d)
+
+### TOC Sticky State
+
 3. **Sticky table of contents**
 
     This feature enhances navigation by keeping the Table of Contents visible as users scroll through the page. You can configure it as follows:
@@ -559,10 +563,6 @@ This setting helps users navigate the content efficiently based on their current
     - **Visible (Default):** The activity title is always displayed in the sticky state, ensuring users can see it at all times.
     - **Hidden:** The activity title is never shown in the sticky state, minimizing distractions.
     - **Hidden on Mobile:** The activity title is hidden in the sticky state only on mobile devices but remains visible on larger screens for better navigation.
-
-![TOC-view](https://github.com/user-attachments/assets/ca88c247-be2d-4d17-8bfa-5a4039c3625d)
-
-### TOC Sticky State
 
 ![sticky-TOC-element](https://github.com/user-attachments/assets/ae168392-0686-477f-acfe-e51045f3dedc)
 
@@ -596,8 +596,6 @@ The Outro in Content Designer is the final element or section within a chapter o
     - **Next:** Displays a "Next" button that links to the next activity in the course sequence.
     - **Back to Course:** Displays a button that redirects to the course overview page.
     - **Back to Section:** Displays a button that links back to the current activity's section within the course.
-
-![outro-image](https://github.com/user-attachments/assets/aad4bc5c-08d0-4afd-87f4-f18deb22bfdc)
 
 ## Content Designer Reports
 
