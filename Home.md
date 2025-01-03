@@ -543,21 +543,21 @@ This setting helps users navigate the content efficiently based on their current
 
 ### TOC Sticky State
 
-3. **Sticky table of contents**
+1. **Sticky table of contents**
 
     This feature enhances navigation by keeping the Table of Contents visible as users scroll through the page. You can configure it as follows:
     - **Disabled:** The TOC remains in its original position and does not move as you scroll.
     - **Enabled:** The TOC becomes sticky and stays visible below the navbar as you scroll down.
     - **Enabled When Scrolling Up:** The TOC becomes sticky only when you scroll up after it has moved out of view, providing quick access to navigation while reviewing content.
 
-4. **Chapter titles in sticky state**
+2. **Chapter titles in sticky state**
 
     These settings determine whether chapter titles remain visible when the Table of Contents (TOC) is in a sticky position. Options include:
      - **Visible (Default):** Chapter titles are always displayed in the sticky state, ensuring users can see them at all times.
      - **Hidden:** Chapter titles are never shown when the TOC is sticky, reducing visual clutter.
      - **Hidden on Mobile:** Chapter titles are hidden in the sticky state only on mobile devices but remain visible on larger screens for better navigation.
 
-5. **Activity title in sticky state**
+3. **Activity title in sticky state**
 
     These settings manage the visibility of the activity title when the Table of Contents (TOC) is in a sticky position. Options include:
     - **Visible (Default):** The activity title is always displayed in the sticky state, ensuring users can see it at all times.
@@ -565,6 +565,10 @@ This setting helps users navigate the content efficiently based on their current
     - **Hidden on Mobile:** The activity title is hidden in the sticky state only on mobile devices but remains visible on larger screens for better navigation.
 
 ![sticky-TOC-element](https://github.com/user-attachments/assets/ae168392-0686-477f-acfe-e51045f3dedc)
+
+**TOC Progress bar**
+
+The progress bar visually tracks students' advancement through the course. It updates dynamically as they complete activities or chapters, giving both students and instructors a clear view of their progress.
 
 ## Outro
 The Outro in Content Designer is the final element or section within a chapter or activity that provides closure to the content. The outro serves as a conclusion and helps learners reflect on what they have learned while guiding them to the next phase of the course module.
