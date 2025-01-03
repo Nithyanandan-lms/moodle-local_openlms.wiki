@@ -607,6 +607,8 @@ The Outro in Content Designer is the final element or section within a chapter o
     - **Back to Course:** Displays a button that redirects to the course overview page.
     - **Back to Section:** Displays a button that links back to the current activity's section within the course.
 
+![outro-image](https://github.com/user-attachments/assets/a15b684b-bb81-4869-a9f1-2d8a72b07239)
+
 ## Content Designer Reports
 
 Content Designer Reports provide valuable insights into how students interact with learning materials. These reports track student progress, showing completed activities and the last access time for each activity. They help instructors monitor learner engagement and ensure that all required tasks are finished. Reports can be customized to focus on specific students, offering a detailed overview of performance and progress throughout the course module.
