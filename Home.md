@@ -567,6 +567,8 @@ This setting helps users navigate the content efficiently based on their current
 ## Outro
 The Outro in Content Designer is the final element or section within a chapter or activity that provides closure to the content. The outro serves as a conclusion and helps learners reflect on what they have learned while guiding them to the next phase of the course module.
 
+![outro](https://github.com/user-attachments/assets/f91a4802-769a-41c7-9f16-f2f4b49fa528)
+
 1. **Image**
 
     Upload an image to display in the Outro section. This image will appear at the end of the content, adding a visual element that complements the closing message or theme, and helps reinforce the course's module overall impact.
@@ -592,12 +594,6 @@ The Outro in Content Designer is the final element or section within a chapter o
     - **Next:** Displays a "Next" button that links to the next activity in the course sequence.
     - **Back to Course:** Displays a button that redirects to the course overview page.
     - **Back to Section:** Displays a button that links back to the current activity's section within the course.
-
-![outro](https://github.com/user-attachments/assets/f91a4802-769a-41c7-9f16-f2f4b49fa528)
-
-## Content designer view page
-
-![content-designer-view-element](https://github.com/user-attachments/assets/e8fbb1fc-3cb6-4582-aae6-0568637ad7df)
 
 ## Content Designer Reports
 
