@@ -292,7 +292,7 @@ A Question in Content Designer refers to an interactive element used to assess l
 ## Table of contents (Pro)
 Click on the **Table of Contents (TOC)** element settings to view and customize its specific options, an element that provides an overview of the structure of a course module or chapter.
 
-![toc-global-setting](https://github.com/user-attachments/assets/1ba2acd8-698f-49c8-bbb0-6ad607db9d14)
+![TOC-global-setting](https://github.com/user-attachments/assets/1ba2acd8-698f-49c8-bbb0-6ad607db9d14)
 
 
 # Content designer module settings
@@ -522,9 +522,9 @@ The Videotime element in Content Designer allows instructional designers to inte
 ![video-time](https://github.com/user-attachments/assets/ce7780f6-847e-4ad8-a6e1-ea5aade74d29)
 
 ## Table of contents
-A Table of Contents (ToC) in Content Designer is a navigational element that provides an overview of the structure of a chapter. It lists all the sections, chapters, and key content elements within the course, allowing learners to quickly locate and navigate to specific parts of the material.
+A Table of Contents (TOC) in Content Designer is a navigational element that provides an overview of the structure of a chapter. It lists all the sections, chapters, and key content elements within the course, allowing learners to quickly locate and navigate to specific parts of the material.
 
-![toc](https://github.com/user-attachments/assets/a841c184-a030-425f-a7a6-83f2696564bd)
+![TOC](https://github.com/user-attachments/assets/a841c184-a030-425f-a7a6-83f2696564bd)
 
 1. **Intro text**
 
@@ -560,9 +560,11 @@ This setting helps users navigate the content efficiently based on their current
     - **Hidden:** The activity title is never shown in the sticky state, minimizing distractions.
     - **Hidden on Mobile:** The activity title is hidden in the sticky state only on mobile devices but remains visible on larger screens for better navigation.
 
-![toc-view](https://github.com/user-attachments/assets/ca88c247-be2d-4d17-8bfa-5a4039c3625d)
+![TOC-view](https://github.com/user-attachments/assets/ca88c247-be2d-4d17-8bfa-5a4039c3625d)
 
-![sticky-toc-element](https://github.com/user-attachments/assets/ae168392-0686-477f-acfe-e51045f3dedc)
+### TOC Sticky State
+
+![sticky-TOC-element](https://github.com/user-attachments/assets/ae168392-0686-477f-acfe-e51045f3dedc)
 
 ## Outro
 The Outro in Content Designer is the final element or section within a chapter or activity that provides closure to the content. The outro serves as a conclusion and helps learners reflect on what they have learned while guiding them to the next phase of the course module.
